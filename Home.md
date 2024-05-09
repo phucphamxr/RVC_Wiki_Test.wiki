@@ -68,7 +68,7 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
 
    * Get the Zephyr source code
 
-        `west init -m https://github.com/renesas/zephyr.git --mr ra8-support-1.3 ~/zephyrproject`
+        `west init -m https://github.com/renesas/zephyr.git --mr ra8-support-PR1.3 ~/zephyrproject`
 
         `cd ~/zephyrproject`
 
