@@ -101,6 +101,7 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
    * Run the Zephyr SDK bundle setup script:
 
         `cd zephyr-sdk-0.16.6`
+
         `./setup.sh`
 
    * Install udev rules, which allow you to flash most Zephyr boards as a regular user
