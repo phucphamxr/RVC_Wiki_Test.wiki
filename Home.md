@@ -156,7 +156,7 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
 
         `west flash`
 
-- **[Special topic for DTC](#Special topic for DTC)**
+- **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
 
 - **Limitations**
 
