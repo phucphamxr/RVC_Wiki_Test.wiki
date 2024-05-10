@@ -1,0 +1,28 @@
+Followings are hardware connection for MCK_RA8T1, for more detail, please visit [MCK-RA8T1 Quick Start Guide](https://www.renesas.com/us/en/document/qsg/mck-ra8t1-quick-start-guide) and [MCK-RA8T1 - User's Manual](https://www.renesas.com/us/en/document/mat/mck-ra8t1-users-manual)
+
+**Use Debug On-Board**
+
+| Jumper | Configurations |
+| ------ | ------ |
+| JP6 | Open |
+
+<img width="854" alt="MCK_RA8T1_Debug_connection" src="https://github.com/renesas/zephyr/assets/128015361/bcf29188-7e4d-4196-b549-c47f9f94227b">
+
+
+- **Hardware connection for UART (echo_bot)**
+
+Loopback for TXD and RXD
+
+| Board | Channel | Pin function | Pin |
+| ------ | ------ | ------ | ------ |
+| MCK-RA8T1 | SCI9 | TXD4 | P714 |
+|        |        | RXD4 | P715 |
+
+- **Hardware connection for SPI bitbang**
+
+Loopback for MISO and MOSI
+
+| Board | Channel | Pin function | Pin |
+| ------ | ------ | ------ | ------ |
+| MCK-RA8T1 | SPI0 | MISO0 | P313 |
+|        |        | MOSI0 | P202 |
