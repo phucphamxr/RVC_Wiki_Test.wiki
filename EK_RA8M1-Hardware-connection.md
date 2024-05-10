@@ -1,0 +1,30 @@
+Followings are hardware connection for EK_RA8M1, for more detail, please visit [EK-RA8M1 - Quick Start Guide](https://www.renesas.com/us/en/document/qsg/ek-ra8m1-quick-start-guide?r=25448206) and [EK-RA8M1 v1 - User's Manual](https://www.renesas.com/us/en/document/mat/ek-ra8m1-v1-users-manual?r=25448206)
+
+**Use Debug On-Board**
+
+| Jumper | Configurations |
+| ------ | ------ |
+| J6 | Closed |
+| J8 | Jumper on pins 1-2 |
+| J9 | Open |
+| J29 | Jumpers on pins 1-2,3-4, 5-6, 7-8 |
+
+<img width="845" alt="EK_RA8M1_Debug_connection" src="https://github.com/renesas/zephyr/assets/128015361/d6a88a20-21fb-44a0-971f-7ee102d09cba">
+
+- **Hardware connection for UART (echo_bot)**
+
+Loopback for TXD and RXD
+
+| Board | Channel | Pin function | Pin |
+| ------ | ------ | ------ | ------ |
+| EK-RA8M1 | SCI2 | TXD2 | PA03 |
+|        |        | RXD2 | PA02 |
+
+- **Hardware connection for SPI bitbang**
+
+Loopback for MISO and MOSI
+
+| Board | Channel | Pin function | Pin |
+| ------ | ------ | ------ | ------ |
+| EK-RA8M1 | SPI1 | MISO1 | P410 |
+|        |        | MOSI1 | P411 |
