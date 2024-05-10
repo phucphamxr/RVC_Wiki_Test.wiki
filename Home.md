@@ -134,6 +134,18 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
 
     `west flash`
 
+   * Note: It is required to install SEGGER JLink (https://www.segger.com/) for west flash. And make sure installed folder is on your PATH environment variable:
+
+        For example,
+
+        `wget --post-data   'accept_license_agreement=accepted&non_emb_ctr=confirmed&submit=Download+software' --no-check-certificate https://www.segger.com/downloads/jlink/JLink_Linux_V796f_x86_64.tgz`
+
+        `tar -xzf JLink_Linux_V796f_x86_64.tgz -C ~/`
+
+        `export PATH=~/JLink_Linux_V796f_x86_64/:$PATH`
+
+   * Refer Hardware connection before flash image.
+
 - **Other applications**
 
    * UART (echo_bot)
@@ -155,6 +167,14 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
         `west build -p always -b ek_ra8m1 samples/drivers/spi_bitbang`
 
         `west flash`
+
+- **Hardware connection**
+
+   * [EK_RA8M1](https://github.com/renesas/zephyr/wiki/EK_RA8M1-Hardware-connection)
+
+   * [EK_RA8D1](https://github.com/renesas/zephyr/wiki/EK_RA8D1-Hardware-connection)
+
+   * [MCK_RA8T1](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
 
 - **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
 
