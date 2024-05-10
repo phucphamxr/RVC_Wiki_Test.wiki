@@ -23,7 +23,7 @@ Welcome to the zephyr wiki!
 | Branch name | Information |
 | ------ | ------ |
 | ra8-support-PR1.3 (latest) | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers |
-| ra8-support-PR1.2 | Support EK-RA8M1 and UART only |
+| ra8-support-1.2 | Support EK-RA8M1 and UART only |
 
 - **Getting Started:**
 
