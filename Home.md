@@ -128,7 +128,7 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
 
         `cd ~/zephyrproject/zephyr`
 
-        `west build -p always -b mck_ra8m1 samples/basic/blinky`
+        `west build -p always -b mck_ra8t1 samples/basic/blinky`
 
 7. Flash the Sample
 
