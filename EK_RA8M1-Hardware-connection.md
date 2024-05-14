@@ -11,7 +11,13 @@ Followings are hardware connection for EK_RA8M1, for more detail, please visit [
 
 <img width="845" alt="EK_RA8M1_Debug_connection" src="https://github.com/renesas/zephyr/assets/128015361/d6a88a20-21fb-44a0-971f-7ee102d09cba">
 
-- **Hardware connection for UART (echo_bot)**
+- **Hardware connection for UART samples**
+
+echo_bot: No additional connection.
+
+zTest (tests/drivers/uart/uart_basic_api): No additional connection.
+
+zTest (tests/drivers/uart/uart_async_api): Loopback for TXD and RXD
 
 Loopback for TXD and RXD
 
@@ -20,7 +26,11 @@ Loopback for TXD and RXD
 | EK-RA8M1 | SCI2 | TXD2 | PA03 |
 |        |        | RXD2 | PA02 |
 
-- **Hardware connection for SPI bitbang**
+- **Hardware connection for SPI samples**
+
+SPI bitbang: Loopback for MISO and MOSI
+
+zTest (tests/drivers/spi/spi_loopback): Loopback for MISO and MOSI
 
 Loopback for MISO and MOSI
 
