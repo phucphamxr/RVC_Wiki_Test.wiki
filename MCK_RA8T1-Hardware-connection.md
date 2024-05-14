@@ -9,7 +9,13 @@ Followings are hardware connection for MCK_RA8T1, for more detail, please visit 
 <img width="854" alt="MCK_RA8T1_Debug_connection" src="https://github.com/renesas/zephyr/assets/128015361/bcf29188-7e4d-4196-b549-c47f9f94227b">
 
 
-- **Hardware connection for UART (echo_bot)**
+- **Hardware connection for UART samples**
+
+echo_bot: No additional connection.
+
+zTest (tests/drivers/uart/uart_basic_api): No additional connection.
+
+zTest (tests/drivers/uart/uart_async_api): Loopback for TXD and RXD
 
 Loopback for TXD and RXD
 
@@ -18,7 +24,11 @@ Loopback for TXD and RXD
 | MCK-RA8T1 | SCI9 | TXD4 | P714 |
 |        |        | RXD4 | P715 |
 
-- **Hardware connection for SPI bitbang**
+- **Hardware connection for SPI samples**
+
+SPI bitbang: Loopback for MISO and MOSI
+
+zTest (tests/drivers/spi/spi_loopback): Loopback for MISO and MOSI
 
 Loopback for MISO and MOSI
 
