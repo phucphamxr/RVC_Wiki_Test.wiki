@@ -40,29 +40,27 @@
 
    * Download Zephyr SDK bundle
 
-        _Note: Support from SDKv0.16.6 only_
+        _Note: Support SDKv0.16.8 or above_
 
         `cd %HOMEPATH%`
 
-        `wget 
-https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.6/zephyr-sdk-0.16.6_windows-x86_64.7z`
+        `wget  https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/zephyr-sdk-0.16.8_windows-x86_64.7z`
 
-        <img width="675" alt="Windows_SDK_2" src="https://github.com/renesas/zephyr/assets/128015361/6eb7a6c3-9fa5-489f-9890-ed95e6f45dea">
-
+        <img width="675" alt="Windows_SDK_2" src="https://github.com/renesas/zephyr/assets/128015361/433ecf4f-fc8c-4acd-8abb-26db68f158df">
 
    * Extract the Zephyr SDK bundle archive:
 
-        `7z x zephyr-sdk-0.16.6_windows-x86_64.7z`
+        `7z x zephyr-sdk-0.16.8_windows-x86_64.7z`
 
-        <img width="674" alt="Window_SDK_Success" src="https://github.com/renesas/zephyr/assets/128015361/99fefa14-de9f-44e9-a31e-d60a0fca8d51">
+        <img width="674" alt="Window_SDK_Success" src="https://github.com/renesas/zephyr/assets/128015361/9d9f231a-574b-4df4-aaf2-80998cddcada">
 
    * Run the Zephyr SDK bundle setup script:
 
-        `cd zephyr-sdk-0.16.6`
+        `cd zephyr-sdk-0.16.8`
 
         `setup.cmd`
 
-        <img width="673" alt="Window_SDK_Success_2" src="https://github.com/renesas/zephyr/assets/128015361/b9549d92-2b8c-4107-bc93-2ba3c6202405">
+        <img width="673" alt="Window_SDK_Success_2" src="https://github.com/renesas/zephyr/assets/128015361/ec4f39b2-4977-4d63-8ffc-5a65a2ab343d">
 
 # 6. Build the Blinky Sample
 
@@ -72,7 +70,7 @@ https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.6/zephyr-sd
 
         `west build -p always -b ek_ra8m1 samples\basic\blinky`
 
-        <img width="675" alt="Windows_build1" src="https://github.com/renesas/zephyr/assets/128015361/d8144b63-4341-4b34-a772-2ff807bbe6d6">
+        <img width="675" alt="Windows_build1" src="https://github.com/renesas/zephyr/assets/128015361/61ed4c10-2074-44bf-8606-0cd55068efc3">
 
         <img width="675" alt="Windows_build2" src="https://github.com/renesas/zephyr/assets/128015361/e8bb31e9-a26d-4972-9de4-eb8c8f03dbec">
 
