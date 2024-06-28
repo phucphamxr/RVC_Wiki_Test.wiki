@@ -39,3 +39,16 @@ Loopback for MISO and MOSI
 | ------ | ------ | ------ | ------ |
 | EK-RA8D1 | SPI0 | MISO0 | P700 |
 |        |        | MOSI0 | P701 |
+
+- **Hardware connection for I2C sample**
+
+zTest (tests/drivers/i2c/i2c_api): Require [GY-271 QMC5883L module](https://www.amazon.in/GY-271-QMC5883L-Electronic-Compass-Magnetic-Field/dp/B09PC55BY9)
+
+Connections:
+| GY271 | EK-RA8D1 |
+|-------|----------|
+| VCC | P3V3 |
+| GND | GND |
+| SCL | P512 (SCL1) |
+| SDA | P511 (SDA1) |
+| DDBY | \- |
