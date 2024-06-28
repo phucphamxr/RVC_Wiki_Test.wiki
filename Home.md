@@ -9,11 +9,11 @@ Welcome to the zephyr wiki!
 
 - **Support RA MCU Devices & Drivers**
 
-| Devices | IOPORT (GPIO) | UART | SPI | Flash | ULPT (timer) | LPM (system power management) | CGC (clock control) | DTC | RSIP (TRNG - Entropy) | CAN | QSPI | ADC | GPT (pwm) | AGT (counter) | I2C | USB-FS | USB-HS | MIPI-DSI | Ethernet |
+| Devices | IOPORT (GPIO) | UART | I2C (Master)| SPI | Flash | ULPT (timer) | LPM (system power management) | CGC (clock control) | DTC | RSIP (TRNG - Entropy) | CAN | QSPI | ADC | GPT (pwm) | AGT (counter) | USB-FS | USB-HS | MIPI-DSI | Ethernet |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| EK-RA8M1 | Support | Support | Support | Support | Support | Support | Support | Support | Support | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
-| EK-RA8D1 | Support | Support | Support | Support | Support | Support | Support | Support | Support | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
-| MCK-RA8T1 | Support | Support | Support | Support | Support | Support | Support | Support | Support | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
+| [EK_RA8M1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra8m1-evaluation-kit-ra8m1-mcu-group)| **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
+| [EK_RA8D1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra8d1-evaluation-kit-ra8d1-mcu-group) | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
+| [MCK_RA8T1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/rtk0ema5k0s00020bj-mck-ra8t1-renesas-flexible-motor-control-kit-ra8t1-mcu-group) | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
 | RA6 devices | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
 | RA4 devices | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
 | RA2 devices | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
@@ -22,16 +22,12 @@ Welcome to the zephyr wiki!
 
 | Branch name | Information |
 | ------ | ------ |
-| ra8-support-PR1.3 (latest) | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers |
-| ra8-support-1.2 | Support EK-RA8M1 and UART only |
+| ra8-support-PR1.3 (latest) | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers <br>**June 28:** <br>- **Restructure with ra8-support-1.2 after it merged into zephyrproject-rtos** <br>- **Add support for I2C driver (master)** <br>- **Fix SPI bitbang's issue in EK_RA8D1 and MCK_RA8T1** |
+| ra8-support-1.2 | Support EK_RA8M1 and UART only - **Merged with zephyrproject-rtos/zephyr** |
 
 - **Getting Started:**
 
-This getting started guide for Ubuntu environment (20.04 LTS).
-
-For Windows environment, please refer to [Getting started guide for Windows environment](https://github.com/renesas/zephyr/wiki/Getting-started-guide-for-Windows-environment)
-
-For other environments, please visit [Zephyr Getting Started](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
+This getting started guide for Ubuntu environment (20.04 LTS), for other environments, please visit [Zephyr Getting Started](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
 
 1. Install dependencies
 
@@ -39,10 +35,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
     `sudo bash kitware-archive.sh`
 
-    `sudo apt install --no-install-recommends git cmake ninja-build gperf \
-  ccache dfu-util device-tree-compiler wget \
-  python3-dev python3-pip python3-setuptools python3-tk python3-wheel xz-utils file \
-  make gcc gcc-multilib g++-multilib libsdl2-dev libmagic1`
+    `sudo apt install --no-install-recommends git cmake ninja-build gperf  ccache dfu-util device-tree-compiler wget python3-dev python3-pip python3-setuptools python3-tk python3-wheel xz-utils file make gcc gcc-multilib g++-multilib libsdl2-dev libmagic1`
 
     Verify the versions of the main dependencies installed on your system
 
@@ -90,51 +83,53 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
    * Download and verify the Zephyr SDK bundle
 
-        _Note: Support from SDKv0.16.6 only_
+        Note: Support SDKv0.16.8 or above
 
         `cd ~`
 
-        `wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.6/zephyr-sdk-0.16.6_linux-x86_64.tar.xz`
+        `wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/zephyr-sdk-0.16.8_linux-x86_64.tar.xz`
 
-        `wget -O - https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.6/sha256.sum | shasum --check --ignore-missing`
+        `wget -O - https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/sha256.sum | shasum --check --ignore-missing`
 
    * Extract the Zephyr SDK bundle archive:
 
-        `tar xvf zephyr-sdk-0.16.6_linux-x86_64.tar.xz`
+        `tar xvf zephyr-sdk-0.16.8_linux-x86_64.tar.xz`
 
    * Run the Zephyr SDK bundle setup script:
 
-        `cd zephyr-sdk-0.16.6`
+        `cd zephyr-sdk-0.16.8`
 
         `./setup.sh`
 
    * Install udev rules, which allow you to flash most Zephyr boards as a regular user
 
-        `sudo cp ~/zephyr-sdk-0.16.6/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d`
+        `sudo cp ~/zephyr-sdk-0.16.8/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d`
 
         `sudo udevadm control --reload`
 
 6. Build the Blinky Sample
 
-   * For EK-RA8M1
+   * For EK_RA8M1
 
         `cd ~/zephyrproject/zephyr`
 
         `west build -p always -b ek_ra8m1 samples/basic/blinky`
 
-   * For EK-RA8D1
+   * For EK_RA8D1
 
         `cd ~/zephyrproject/zephyr`
 
         `west build -p always -b ek_ra8d1 samples/basic/blinky`
 
-   * For MCK-RA8T1
+   * For MCK_RA8T1
 
         `cd ~/zephyrproject/zephyr`
 
         `west build -p always -b mck_ra8t1 samples/basic/blinky`
 
 7. Flash the Sample
+
+    **CAUTION:** Please use linker which provided with RA MCU. If use with a modified linker, please ensure that OFS region is reserved, or it can damage MCU.
 
     `west flash`
 
@@ -174,13 +169,13 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
 - **Hardware connection**
 
-   * [EK_RA8M1](https://github.com/renesas/zephyr/wiki/EK_RA8M1-Hardware-connection)
+   * [EK_RA8M1](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/EK_RA8M1-Hardware-connection)
 
-   * [EK_RA8D1](https://github.com/renesas/zephyr/wiki/EK_RA8D1-Hardware-connection)
+   * [EK_RA8D1](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/EK_RA8D1-Hardware-connection)
 
-   * [MCK_RA8T1](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
+   * [MCK_RA8T1](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/MCK_RA8T1-Hardware-connection)
 
-- **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
+- **[Special topic for DTC](#Special topic for DTC)**
 
 - **Limitations**
 
@@ -195,7 +190,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
    
    * Drivers are verified limitedly with zTest only.
 
-   * "SPI bitbang" sample application hasn't worked in EK-RA8D1 and MCK-RA8T1
+   * ~~"SPI bitbang" sample application hasn't worked in EK_RA8D1 and MCK_RA8T1~~
 
 - **Related Links & Contact Information**
 
@@ -206,3 +201,11 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
     RA Product Support Forum: www.renesas.com/ra/forum
 
     Support: www.renesas.com/support
+
+- **History**
+
+| Date | Description |
+| ------ | ------ |
+| April 30, 2024 | Add "ra8-support-1.2" branch which minimal support for EK_RA8M1 (GPIO, UART) |
+| May 10, 2024 | - Add "ra8-support-PR1.3" branch which support for EK_RA8D1, MCK_RA8T1, SPI, Flash, ULPT (timer), LPM (system power managment), CGC, DTC, RSIP <br>- Add wiki page which guide for setup environment and samples' execution in RA8 boards with ra8-support-PR1.3 branch |
+| June 28, 2024 | - Update "ra8-support-PR1.3" branch: <br>+ Re-structure with ra8-support-1.2 after it merged to zephyrproject-rtos <br>+ Add I2C driver (master) <br>+ Fix issue of SPI bitbang <br>- Wiki: <br>+ [Home] Add updated information of ra8-support-PR1.3 <br>- [Home] Update SDK version to v0.16.8 <br>- [Home] Remove SPI bitbang limitation in EK_RA8D1 and MCK_RA8T1 <br>+ [EK_RA8D1 Hardware connection] [EK_RA8M1 Hardware connection] [MCK_RA8T1 Hardware connection] Add hardware connection for I2C sample <br>+ [Getting started guide for Windows environment] Update SDK version to v0.16.8 |
