@@ -27,7 +27,11 @@ Welcome to the zephyr wiki!
 
 - **Getting Started:**
 
-This getting started guide for Ubuntu environment (20.04 LTS), for other environments, please visit [Zephyr Getting Started](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
+This getting started guide for Ubuntu environment (20.04 LTS).
+
+For Windows environment, please refer to [Getting started guide for Windows environment](https://github.com/renesas/zephyr/wiki/Getting-started-guide-for-Windows-environment)
+
+For other environments, please visit [Zephyr Getting Started](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
 
 1. Install dependencies
 
@@ -83,7 +87,7 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
 
    * Download and verify the Zephyr SDK bundle
 
-        Note: Support SDKv0.16.8 or above
+        _Note: Support SDKv0.16.8 or above_
 
         `cd ~`
 
@@ -169,13 +173,13 @@ This getting started guide for Ubuntu environment (20.04 LTS), for other environ
 
 - **Hardware connection**
 
-   * [EK_RA8M1](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/EK_RA8M1-Hardware-connection)
+   * [EK_RA8M1](https://github.com/renesas/zephyr/wiki/EK_RA8M1-Hardware-connection)
 
-   * [EK_RA8D1](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/EK_RA8D1-Hardware-connection)
+   * [EK_RA8D1](https://github.com/renesas/zephyr/wiki/EK_RA8D1-Hardware-connection)
 
-   * [MCK_RA8T1](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/MCK_RA8T1-Hardware-connection)
+   * [MCK_RA8T1](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
 
-- **[Special topic for DTC](#Special topic for DTC)**
+- **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
 
 - **Limitations**
 
