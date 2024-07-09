@@ -60,4 +60,4 @@ Connections:
 | ------ | ------ |
 | J61 | Open |
 
-![Ethernet](https://github.com/renesas/zephyr/assets/152472968/dc186fef-4675-4e8e-9f32-819f062235dd)
+![Screenshot 2024-07-09 194254](https://github.com/renesas/zephyr/assets/152472968/e87b36e0-7ac6-4561-b958-481a1b85c92c)
