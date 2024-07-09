@@ -177,6 +177,8 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
        https://docs.zephyrproject.org/latest/samples/net/dhcpv4_client/README.html
 
+       Before flashing application to board, start dhcp server on host PC according to [sample guideline](https://docs.zephyrproject.org/latest/samples/net/dhcpv4_client/README.html#frdm-k64f)
+
        `cd ~/zephyrproject/zephyr`
 
        `west build -p always -b ek_ra8m1 samples/net/dhcpv4_client`
