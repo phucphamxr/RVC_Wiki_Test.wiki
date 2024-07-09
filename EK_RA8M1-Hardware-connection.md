@@ -52,3 +52,12 @@ Connections:
 | SCL | P512 (SCL1) |
 | SDA |	P511 (SDA1) |
 | DDBY | - |
+
+- **Hardware connection for DHCPv4 client samples**
+
+**Remove** jumper J61 to enable Ethernet B
+| Jumper | Configurations |
+| ------ | ------ |
+| J61 | Open |
+
+![Ethernet](https://github.com/renesas/zephyr/assets/152472968/dc186fef-4675-4e8e-9f32-819f062235dd)
