@@ -71,3 +71,12 @@
 <img width="845" src="https://github.com/user-attachments/assets/232a620c-d0e9-45da-a3e3-e5fb094eabf0">
 
 
+**Result:**
+- For each message MQTT test client send to top "zephyr_sample/downlink" board will response with a message to "zephyr_sample/data":
+
+<img width="845" src="https://github.com/user-attachments/assets/a464cb1b-67d3-402e-9749-4f9e2fbece88">
+
+- Log show on board console:
+
+<img width="845" src="https://github.com/user-attachments/assets/d16f60bc-f571-49c3-81b5-bf1a56a49f8f">
+
