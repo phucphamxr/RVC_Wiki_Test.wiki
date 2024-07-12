@@ -56,11 +56,11 @@
 
 3. Build and Flash application to board.
 
-`cd ~/zephyrproject/zephyr`
+    `cd ~/zephyrproject/zephyr`
 
-`west build -b ek_ra8m1 -p always samples/net/cloud/aws_iot_mqtt/`
+    `west build -b ek_ra8m1 -p always samples/net/cloud/aws_iot_mqtt/`
 
-`west flash`
+    `west flash`
 
 4. Verify result using "MQTT test client" on AWS IoT console.
 
