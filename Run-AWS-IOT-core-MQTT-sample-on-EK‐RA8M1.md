@@ -45,15 +45,16 @@
 
 <img width="845" src="https://github.com/renesas/zephyr/assets/152472968/c669d3c2-88e1-47d5-a101-699f1cc8f985">
 
-5. Copy the downloaded the certificats and keys file in step 4 to "zephyr/samples/net/cloud/aws_iot_mqtt/src/creds" and execute "zephyr/samples/net/cloud/aws_iot_mqtt/src/creds/convert_keys.py", it will help to generate the key in form of C code for the sample.
+- **Setup, Build and Verify sanmple application**
+1. Copy the downloaded the certificates and keys file in step 4 to "zephyr/samples/net/cloud/aws_iot_mqtt/src/creds" and execute "zephyr/samples/net/cloud/aws_iot_mqtt/src/creds/convert_keys.py", it will help to generate the key in form of C code for the sample.
 
-6. Modify "CONFIG_AWS_ENDPOINT" config in "zephyr/samples/net/cloud/aws_iot_mqtt/src/prj.conf" to your AWS account End point (it can be check in IoT Core console -> Settings)
+2. Modify "CONFIG_AWS_ENDPOINT" config in "zephyr/samples/net/cloud/aws_iot_mqtt/src/prj.conf" to your AWS account End point (it can be check in IoT Core console -> Settings)
 
 <img width="845" src="https://github.com/renesas/zephyr/assets/152472968/beaf5853-0c92-4c16-a9f0-73b897fa0242">
 
 <img width="845" src="https://github.com/renesas/zephyr/assets/152472968/dab02c6f-6650-4618-b2d9-2c3654bf1929">
 
-7. Build and Flash application to board.
+3. Build and Flash application to board.
 
 `cd ~/zephyrproject/zephyr`
 
@@ -61,7 +62,7 @@
 
 `west flash`
 
-8. Verify result using "MQTT test client" on AWS IoT console.
+4. Verify result using "MQTT test client" on AWS IoT console.
 
 - The sample is created to Publish a message to topic "zephyr_sample/data" and Subscribe to topic "zephyr_sample/downlink". On AWS IoT console "MQTT test client" we can Subcribe to topic "zephyr_sample/data" to verify message sent from board and publish a message to topic "zephyr_sample/downlink" to send a message to the board
 
