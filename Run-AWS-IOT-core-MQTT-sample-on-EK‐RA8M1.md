@@ -1,4 +1,4 @@
-- **Hardware connection**
+## **Hardware connection**
 
 **Remove** jumper J61 to enable Ethernet B
 
@@ -9,7 +9,7 @@
 <img width="845" src="https://github.com/user-attachments/assets/16eb784a-f273-4ea5-943c-20c0aeb1f91b">
 
 
-- **AWS IoT Core setup**
+## **AWS IoT Core setup**
 
 1. To run this sample, you need to create an account on Amazon Web Services: https://aws.amazon.com/
 
@@ -65,7 +65,7 @@
 
 <img width="845" src="https://github.com/renesas/zephyr/assets/152472968/c669d3c2-88e1-47d5-a101-699f1cc8f985">
 
-- **Setup, Build and Verify sanmple application**
+## **Setup, Build and Verify sanmple application**
 1. Copy the downloaded the certificates and keys file in step 4 to "zephyr/samples/net/cloud/aws_iot_mqtt/src/creds" and execute "zephyr/samples/net/cloud/aws_iot_mqtt/src/creds/convert_keys.py", it will help to generate the key in form of C code for the sample.
 
 2. Modify "CONFIG_AWS_ENDPOINT" config in "zephyr/samples/net/cloud/aws_iot_mqtt/prj.conf" to your AWS account End point (it can be check in AWS IoT -> Settings)
