@@ -6,7 +6,8 @@
 | ------ | ------ |
 | J61 | Open |
 
-<img width="845" src="https://github.com/renesas/zephyr/assets/152472968/e87b36e0-7ac6-4561-b958-481a1b85c92c">
+<img width="845" src="https://github.com/user-attachments/assets/16eb784a-f273-4ea5-943c-20c0aeb1f91b">
+
 
 - **AWS IoT Core setup**
 
