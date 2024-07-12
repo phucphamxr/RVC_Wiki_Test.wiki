@@ -63,5 +63,10 @@
 
 8. Verify result using "MQTT test client" on AWS IoT console.
 
-- The sample is created to Publish a message to topic "zephyr_sample/data" and Subscribe to topic "zephyr_sample/downlink". On AWS IoT console "MQTT test client" we can 
+- The sample is created to Publish a message to topic "zephyr_sample/data" and Subscribe to topic "zephyr_sample/downlink". On AWS IoT console "MQTT test client" we can Subcribe to topic "zephyr_sample/data" to verify message sent from board and publish a message to topic "zephyr_sample/downlink" to send a message to the board
+
+<img width="845" src="https://github.com/user-attachments/assets/a60b7241-8054-4789-a53b-b2170d3b0217">
+
+<img width="845" src="https://github.com/user-attachments/assets/232a620c-d0e9-45da-a3e3-e5fb094eabf0">
+
 
