@@ -23,8 +23,8 @@ Welcome to the zephyr wiki!
 | Branch name | Information |
 | ------ | ------ |
 | ra8-support-PR1.3-ethernet | Same feature as ra8-support-PR1.3-integrated with addtional ethernet driver support |
-| ra8-support-PR1.3-integrated | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers <br>**June 28:** <br>- **Restructure with ra8-support-1.2 after it merged into zephyrproject-rtos** <br>- **Add support for I2C driver (master)** <br>- **Fix SPI bitbang's issue in EK_RA8D1 and MCK_RA8T1**|
-| ra8-support-PR1.3 | Zephyr RTOS upstream branch <br> - Add basic support for EK-RA8D1 and MCK-RA8T1 boards |
+| ra8-support-PR1.3-integrated | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers <br>**Jul 31:** <br>- **Restructure with ra8-support-1.2 after it merged into zephyrproject-rtos** <br>- **Add support for I2C driver (master)** <br>- **Fix SPI bitbang's issue in EK_RA8D1 and MCK_RA8T1**|
+| ra8-support-PR1.3 | Zephyr RTOS upstream branch <br> **Jul 31:** <br> - Add basic support for EK-RA8D1 and MCK-RA8T1 boards |
 | ra8-support-1.2 | Support EK_RA8M1 and UART only - **Merged with zephyrproject-rtos/zephyr** |
 
 
