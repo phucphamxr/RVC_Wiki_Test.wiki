@@ -2,7 +2,7 @@
 
 - [Board set-up](#board-set-up)
 - [Debug connection](#debug-connection)
-- [Hardware connection for samples](#hardware-connection-for-samples)
+- [Hardware connection for tests and samples](#hardware-connection-for-tests-and-samples)
 
 Followings are hardware connection for RZ/G3S SMARC Evaluation Kit, for more detail, please visit the following links
 
@@ -64,7 +64,7 @@ to run BL2 TF-A on Cortex-A55 System Core before starting Zephyr. The minimal st
 ![rzg3s-debug-connection](https://github.com/user-attachments/assets/4f8fa311-b31e-4e7f-85e7-78bc3be8a0d8)
 
 
-## Hardware connection for samples ##
+## Hardware connection for tests and samples ##
 
 An additional UART port is required for Cortex-M33 System Core. It can be accessed by connecting [Pmod USBUART](https://store.digilentinc.com/pmod-usbuart-usb-to-uart-interface/) to the upper side of ``PMOD1_3A``. The below image shows how to access the UART port of Cortex-M33 System Core via Pmod USBUART.
 
