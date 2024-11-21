@@ -5,3 +5,4 @@
 - [MCK_RA8T1 Hardware connection](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
 - [Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)
 - [Run AWS IOT core MQTT sample on EK‐RA8M1](https://github.com/renesas/zephyr/wiki/Run-AWS-IOT-core-MQTT-sample-on-EK%E2%80%90RA8M1)
+- [RZG3S_SMARC Hardware connection](https://github.com/renesas/zephyr/wiki/RZG3S_SMARC-Hardware-connection)
