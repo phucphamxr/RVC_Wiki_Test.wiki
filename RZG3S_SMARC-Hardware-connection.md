@@ -1,4 +1,4 @@
-#### Table of Contents
+# Table of Contents
 
 - [Board set-up](#board-set-up)
 - [Debug connection](#debug-connection)
