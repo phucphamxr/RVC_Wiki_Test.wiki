@@ -115,23 +115,23 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
         `cd ~`
 
-        `wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/zephyr-sdk-0.16.8_linux-x86_64.tar.xz`
+        `wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.17.0/zephyr-sdk-0.17.0_linux-x86_64.tar.xz`
 
-        `wget -O - https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/sha256.sum | shasum --check --ignore-missing`
+        `wget -O - https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.17.0/sha256.sum | shasum --check --ignore-missing`
 
    * Extract the Zephyr SDK bundle archive:
 
-        `tar xvf zephyr-sdk-0.16.8_linux-x86_64.tar.xz`
+        `tar xvf zephyr-sdk-0.17.0_linux-x86_64.tar.xz`
 
    * Run the Zephyr SDK bundle setup script:
 
-        `cd zephyr-sdk-0.16.8`
+        `cd zephyr-sdk-0.17.0`
 
         `./setup.sh`
 
    * Install udev rules, which allow you to flash most Zephyr boards as a regular user
 
-        `sudo cp ~/zephyr-sdk-0.16.8/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d`
+        `sudo cp ~/zephyr-sdk-0.17.0/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /etc/udev/rules.d`
 
         `sudo udevadm control --reload`
 
