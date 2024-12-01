@@ -2,21 +2,40 @@ Welcome to the zephyr wiki!
 
 - **Project Overview**
 
-	Zephyr project for Renesas RA MCU devices. It requires hal_renesas module: https://github.com/renesas/hal_renesas for operation.
+	Zephyr project for Renesas RA MCU & RZ MPU devices. It requires hal_renesas module: https://github.com/renesas/hal_renesas for operation.
 
 	To get started with Zephyr, visit website at https://www.zephyrproject.org/ and explore the documentation and tutorials.
 
 
-- **Support RA MCU Devices & Drivers**
+- **Support Renesas RA MCU & RZ MPU Devices & Drivers**
 
-| Devices | IOPORT (GPIO) | UART | I2C (Master)| SPI | Flash | ULPT (timer) | LPM (system power management) | CGC (clock control) | DTC | RSIP (TRNG - Entropy) | CAN | QSPI | ADC | GPT (pwm) | AGT (counter) | USB-FS | USB-HS | MIPI-DSI | Ethernet |
-| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| [EK_RA8M1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra8m1-evaluation-kit-ra8m1-mcu-group)| **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | **Support** |
-| [EK_RA8D1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra8d1-evaluation-kit-ra8d1-mcu-group) | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
-| [MCK_RA8T1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/rtk0ema5k0s00020bj-mck-ra8t1-renesas-flexible-motor-control-kit-ra8t1-mcu-group) | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
-| RA6 devices |  **Support** | **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
-| RA4 devices |  **Support** |  **Support** | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
-| RA2 devices | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning | Planning |
+**Support**: Available on "main" branch
+
+**Support(1)**: Available on "wip" branches
+
+| Devices                                                                                                                                                                               | Kernel porting    | GPIO           | UART                      | I2C (Master)             | SPI                  | Flash                     | System Timer          | System Power Management   | Clock control        | DTC            | TRNG (Entropy)   | CAN                     | Flash (OSPI)   | SDHC                  | Flash (QSPI)   | ADC            | PWM                  | Counter           | USB-FS (Device)   | USB-FS (Host)   | USB-HS (Device)   | USB-HS (Host)   | MIPI-DSI       | Ethernet       | IPM            |
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------|:---------------|:--------------------------|:-------------------------|:---------------------|:--------------------------|:----------------------|:--------------------------|:---------------------|:---------------|:-----------------|:------------------------|:---------------|:----------------------|:---------------|:---------------|:---------------------|:------------------|:------------------|:----------------|:------------------|:----------------|:---------------|:---------------|:---------------|
+| [EK-RA8M1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra8m1-evaluation-kit-ra8m1-mcu-group)                                          | -                 | **Support**    | **Support** - SCI-B-UART  | **Support** - IIC Master | **Support** - SPI-B  | **Support** - Flash_hp    | **Support(1)** - ULPT | **Support(1)** - LPM      | **Support** - CGC    | **Support**    | **Support**      | **Support** - CAN_FD    | **Support(1)** | **Support(1)** - SDHI | -              | **Support**    | **Support** - GPT    | **Support** - AGT | Planning          | Planning        | **Support(1)**    | Planning        | -              | **Support(1)** | -              |
+| [EK-RA8D1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra8d1-evaluation-kit-ra8d1-mcu-group)                                          | -                 | **Support**    | **Support** - SCI-B-UART  | **Support** - IIC Master | **Support** - SPI-B  | **Support** - Flash_hp    | **Support(1)** - ULPT | **Support(1)** - LPM      | **Support** - CGC    | **Support**    | **Support**      | **Support** - CAN_FD    | **Support(1)** | **Support(1)** - SDHI | -              | **Support(1)** | **Support** - GPT    | **Support** - AGT | Planning          | Planning        | **Support(1)**    | Planning        | **Support(1)** | **Support(1)** | -              |
+| [MCK-RA8T1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/rtk0ema5k0s00020bj-mck-ra8t1-renesas-flexible-motor-control-kit-ra8t1-mcu-group) | -                 | **Support**    | **Support** - SCI-B-UART  | **Support** - IIC Master | **Support** - SPI-B  | **Support** - Flash_hp    | **Support(1)** - ULPT | **Support(1)** - LPM      | **Support** - CGC    | **Support**    | **Support**      | **Support** - CAN_FD    | -              | **Support(1)** - SDHI | -              | **Support(1)** | **Support** - GPT    | **Support** - AGT | Planning          | Planning        | -                 | -               | -              | **Support(1)** | -              |
+| [EK-RA6M1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m1-evaluation-kit-ra6m1-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | **Support** - IIC Master | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | **Support(1)**   | Planning                | -              | Planning              | -              | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | -                 | -               | -                 | -               | -              | -              | -              |
+| [EK-RA6M2](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m2-evaluation-kit-ra6m2-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | **Support** - IIC Master | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | **Support(1)**   | Planning                | -              | Planning              | -              | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | Planning          | -               | -                 | -               | -              | -              | -              |
+| [EK-RA6M3](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m3-evaluation-kit-ra6m3-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | **Support** - IIC Master | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | **Support(1)**   | Planning                | -              | Planning              | **Support(1)** | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | Planning          | Planning        | **Support(1)**    | Planning        | -              | Planning       | -              |
+| [EK-RA6M4](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m4-evaluation-kit-ra6m4-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | **Support** - IIC Master | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | Planning                | Planning       | Planning              | **Support(1)** | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | Planning          | Planning        | -                 | -               | -              | Planning       | -              |
+| [EK-RA6M5](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m5-evaluation-kit-ra6m5-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | **Support** - IIC Master | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | Planning                | Planning       | Planning              | **Support(1)** | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | Planning          | Planning        | **Support(1)**    | Planning        | -              | Planning       | -              |
+| [EK-RA6E2](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6e2-evaluation-kit-ra6e2-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | -                        | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGTW       | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | **Support(1)** - CAN_FD | -              | -                     | **Support(1)** | **Support(1)** | **Support(1)** - GPT | Planning          | Planning          | -               | -                 | -               | -              | -              | -              |
+| [FPB-RA6E2](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/fpb-ra6e2-fast-prototyping-board-ra6e2-mcu-group)                                   | -                 | **Support**    | **Support** - SCI-UART    | -                        | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGTW       | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | **Support(1)** - CAN_FD | -              | -                     | -              | **Support(1)** | **Support(1)** - GPT | Planning          | -                 | -               | -                 | -               | -              | -              | -              |
+| [FPB-RA6E1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/fpb-ra6e1-fast-prototyping-board-ra6e1-mcu-group)                                   | -                 | **Support**    | **Support** - SCI-UART    | **Support** - IIC Master | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | Planning                | -              | Planning              | -              | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | -                 | -               | -                 | -               | -              | -              | -              |
+| [EK-RA4E2](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4e2-evaluation-kit-ra4e2-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | -                        | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGTW       | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | **Support(1)** - CAN_FD | -              | -                     | -              | **Support(1)** | **Support(1)** - GPT | Planning          | Planning          | -               | -                 | -               | -              | -              | -              |
+| [EK-RA4M2](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4m2-evaluation-kit-ra4m2-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | Planning - IIC Master    | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | Planning                | -              | Planning              | Planning       | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | Planning          | Planning        | -                 | -               | -              | -              | -              |
+| [EK-RA4M3](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4m3-evaluation-kit-ra4m3-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | Planning - IIC Master    | **Support** - SPI    | **Support(1)** - Flash_hp | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | Planning                | -              | Planning              | Planning       | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | Planning          | Planning        | -                 | -               | -              | -              | -              |
+| [EK-RA4W1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4w1-evaluation-kit-ra4w1-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | Planning - IIC Master    | **Support** - SPI    | Planning                  | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | **Support**    | Planning         | Planning                | -              | -                     | -              | **Support(1)** | **Support(1)** - GPT | **Support** - AGT | -                 | -               | -                 | -               | -              | -              | -              |
+| [EK-RA4M1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4m1-evaluation-kit-ra4m1-mcu-group)                                             | -                 | **Support(1)** | **Support(1)** - SCI-UART | Planning - IIC Master    | **Support(1)** - SPI | Planning                  | Planning - AGT        | Planning  - LPM           | **Support(1)** - CGC | **Support(1)** | Planning         | Planning                | -              | -                     | -              | Planning       | Planning             | **Support(1)**    | Planning          | -               | -                 | -               | -              | -              | -              |
+| [EK-RA2A1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra2a1-evaluation-kit-ra2a1-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | Planning - IIC Master    | **Support** - SPI    | Planning                  | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | Planning       | Planning         | Planning                | -              | -                     | -              | Planning       | **Support(1)** - GPT | **Support** - AGT | Planning          | -               | -                 | -               | -              | -              | -              |
+| [EK-RA2L1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra2l1-evaluation-kit-ra2l1-mcu-group)                                             | -                 | Planning       | Planning - SCI-UART       | Planning - IIC Master    | Planning             | Planning                  | Planning - AGT        | Planning  - LPM           | Planning - CGC       | Planning       | Planning         | Planning                | -              | -                     | -              | Planning       | Planning             | Planning          | -                 | -               | -                 | -               | -              | -              | -              |
+| [RZ/G3S_SMARC](https://www.renesas.com/en/products/microcontrollers-microprocessors/rz-mpus/rzg3s-evkit-evaluation-board-kit-rzg3s-mpu)                                               | -                 | Planning       | Planning - SCIF-UART      | Planning - IIC Master    | Planning - SPI       | -                         | Planning - GTM        | -                         | Planning - CPG       | -              | -                | Planning - CAN_FD       | -              | Planning              | Planning       | Planning       | Planning - GPT       | Planning - GTM    | Planning          | Planning        | Planning          | Planning        | -              | Planning       | Planning - MHU |
+| [RSKRX130](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx130-512kb-starter-kit-renesas-starter-kit-rx130-512kb)        | **Support(1)**    | **Support(1)** | **Support(1)**            | Planning - IIC Master    | Planning             | Planning                  | **Support(1)**        | Planning                  | **Support(1)**       | Planning       | -                | -                       | -              | -                     | -              | Planning       | Planning             | -                 | -                 | -               | -                 | -               | -              | -              | -              |
+
 
 - **Repository branches information**
 
@@ -26,7 +45,9 @@ Welcome to the zephyr wiki!
 | ra8-support-PR1.3-integrated | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers <br>**Jul 31:** <br>- **Restructure with ra8-support-1.2 after it merged into zephyrproject-rtos** <br>- **Add support for I2C driver (master)** <br>- **Fix SPI bitbang's issue in EK_RA8D1 and MCK_RA8T1**|
 | ra8-support-PR1.3 | Zephyr RTOS upstream branch <br> **Jul 31:** <br> - Add basic support for EK-RA8D1 and MCK-RA8T1 boards |
 | ra8-support-1.2 | Support EK_RA8M1 and UART only - **Merged with zephyrproject-rtos/zephyr** |
-
+| wip_ra | Work in progress for RA platforms. Contain latest supports for RA platforms. It included modules under review in Pull Request (PR). Branch will be maintained on Friday by bi-weekly |
+| rzg3s-support-1.1 | Support RZG3S-SMARC with GPIO and UART only |
+| upstream/rx_zephyr_support_PR1.1 | Support for RSKRX130 (RX architecture, GPIO, UART, System timer and Clock control) |
 
 - **Getting Started:**
 
@@ -72,7 +93,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
    * Get the Zephyr source code
 
-        `west init -m https://github.com/renesas/zephyr.git --mr ra8-support-PR1.3 ~/zephyrproject`
+        `west init -m https://github.com/renesas/zephyr.git --mr wip_ra ~/zephyrproject`
 
         `cd ~/zephyrproject`
 
@@ -114,7 +135,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
         `sudo udevadm control --reload`
 
-6. Build the Blinky Sample
+6. Build a Zephyr sample
 
    * For EK_RA8M1
 
@@ -134,9 +155,39 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
         `west build -p always -b mck_ra8t1 samples/basic/blinky`
 
+   * For EK_RA6M3
+
+        `cd ~/zephyrproject/zephyr`
+
+        `west build -p always -b ek_ra6m3 samples/basic/blinky`
+
+   * For RZG3S_SMARC
+
+        `cd ~/zephyrproject/zephyr`
+
+        `west build -p always -b rzg3s_smarc/r9a08g045s33gbg/cm33 samples/hello_world`
+
+   * For RSK-RX130-512KB
+
+      Currently Zephyr SDK is not supported we need to install GCC for RX tool chain separately:
+
+      * Download and install GCC for RX v8.3.0.202405 toolchain:
+  
+                  https://llvm-gcc-renesas.com/rx-download-toolchains/
+
+      * Set env variable:
+
+               $ export RXGCC_TOOLCHAIN_PATH=<Path into your installed tool chain>
+               $ export ZEPHYR_TOOLCHAIN_VARIANT=rxgcc
+
+      * Build blinky sample
+
+               $ cd ~/zephyrproject/zephyr
+               $ west build -p always -b rsk_rx130_512kb samples/basic/blinky
+
 7. Flash the Sample
 
-    **CAUTION:** Please use linker which provided with RA MCU. If use with a modified linker, please ensure that OFS region is reserved, or it can damage MCU.
+    **CAUTION:** Please use linker which provided with RA MCU, RZ MPU. If use with a modified linker, please ensure that OFS region is reserved, or it can damage MCU and MPU.
 
     `west flash`
 
@@ -186,6 +237,16 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
        `west flash`
 
+  * USB MASS
+
+       https://docs.zephyrproject.org/latest/samples/subsys/usb/mass/README.html
+
+       `cd ~/zephyrproject/zephyr`
+
+       `west build -p always -b ek_ra6m3 samples/subsys/usb/mass -DCONF_FILE=usbd_next_prj.conf -DDTC_OVERLAY_FILE=ramdisk.overlay`
+
+       `west flash`
+
 - **Hardware connection**
 
    * [EK_RA8M1](https://github.com/renesas/zephyr/wiki/EK_RA8M1-Hardware-connection)
@@ -194,22 +255,26 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
    * [MCK_RA8T1](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
 
+   * [EK_RA6M3](https://github.com/renesas/zephyr/wiki/EK_RA6M3-Hardware-connection)
+
+   * [RZG3S_SMARC](https://github.com/renesas/zephyr/wiki/RZG3S_SMARC-Hardware-connection)
+
 - **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
 
 - **Limitations**
 
-   * ULPT (timer) is supported as timer in system low power management. To get its feature, must enable PM (CONFIG_PM=y) in application.
-
-   * CGC (Clock control) has just supported 3 basic API:
-      1. clock_control_on()
-      2. clock_control_off()
-      3. clock_control_get_rate()
-  
-   * RSIP (TRNG - Entropy) only supports API: entropy_get_entropy()
-   
    * Drivers are verified limitedly with zTest only.
 
-   * ~~"SPI bitbang" sample application hasn't worked in EK_RA8D1 and MCK_RA8T1~~
+   **Limitations for RA**
+
+      * ULPT (timer) is supported as timer in system low power management. To get its feature, must enable PM (CONFIG_PM=y) in application.
+
+      * CGC (Clock control) has just supported 3 basic API:
+         1. clock_control_on()
+         2. clock_control_off()
+         3. clock_control_get_rate()
+  
+      * RSIP (TRNG - Entropy) only supports API: entropy_get_entropy()
 
 - **Related Links & Contact Information**
 
@@ -218,6 +283,10 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
     RA Product Information: www.renesas.com/ra
 
     RA Product Support Forum: www.renesas.com/ra/forum
+
+    RZ Product Information: www.renesas.com/en/products/microcontrollers-microprocessors/rz-mpus
+
+    RZ Product Support Forum: https://community.renesas.com/rz
 
     Support: www.renesas.com/support
 
@@ -230,3 +299,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 | June 28, 2024 | - Update "ra8-support-PR1.3" branch: <br>+ Re-structure with ra8-support-1.2 after it merged to zephyrproject-rtos <br>+ Add I2C driver (master) <br>+ Fix issue of SPI bitbang <br>- Wiki: <br>+ [Home] Add updated information of ra8-support-PR1.3 <br>- [Home] Update SDK version to v0.16.8 <br>- [Home] Remove SPI bitbang limitation in EK_RA8D1 and MCK_RA8T1 <br>+ [EK_RA8D1 Hardware connection] [EK_RA8M1 Hardware connection] [MCK_RA8T1 Hardware connection] Add hardware connection for I2C sample <br>+ [Getting started guide for Windows environment] Update SDK version to v0.16.8 |
 | July 8, 2024 | - Update "ra8-support-PR1.3-ethernet" branch <br>+ Add ethernet driver support for RA8 board <br> Wiki: <br>- [Home] Update dhcpv4 client sample<br>- [EK_RA8M1 Hardware connection] Update hardware setup for Ethernet dhcpv4 client sample verification |
 | July 31, 2024 | - Add "ra8-support-1.3-integrated" branch as backup branch of "ra8-support-PR1.3", "ra8-support-PR1.3" is now change to only support for the RA8D1 and RA8T1 board support on Zephyr for upstreaming purpose |
+| October 23, 2024 | - Add "wip_ra" branch which is integrated branch for work in progress (under review in PR) of RA platforms |
+| November 12, 2024 | Add "rzg3s-support-1.1" branch which minimal support for RZ/G3S_SMARC (GPIO, UART) |
+| November 18, 2024 | Add "upstream/rx_zephyr_support_PR1.1" branch which minimal support for RSKRX130 |
+| November 30, 2024 | Update "wip_ra" branch which synchronize with "main" branch and add new support for: <br>+ EK-RA4M1 board. <br>+ Entropy (TRNG) on EK-RA6M1, EK-RA6M2 and EK-RA6M3. <br>+ CAN on EK-RA6E2, FPB-RA6E2 and EK-RA4E2. <br>+ OSPI Flash on EK-RA8M1 and EK-RA8D1. <br>+ SDHC on EK-RA8M1, EK-RA8D1 and MCK-RA8T1. <br>+ ADC on RA6 boards and EK-RA4E2, EK-RA4M2, EK-RA4M3 and EK-RA4W1. <br>+ PWM (GPT) on RA6 and RA4 boards (except EK-RA4M1) and EK-RA2A1. <br>+ I2C on EK-RA4M2, EK-RA4M3, EK-RA4W1 and EK-RA2A1. |
