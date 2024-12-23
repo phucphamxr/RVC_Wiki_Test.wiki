@@ -260,7 +260,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
    * [RZG3S_SMARC](https://github.com/renesas/zephyr/wiki/RZG3S_SMARC-Hardware-connection)
 
-   * [RSKRX130](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/RSKRX130-Hardware-connection)
+   * [RSKRX130](https://github.com/renesas/zephyr/wiki/RSKRX130-Hardware-Connection)
 
 - **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
 
