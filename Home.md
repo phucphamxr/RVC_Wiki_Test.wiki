@@ -11,7 +11,7 @@ Welcome to the zephyr wiki!
 
 **Support**: Available on "main" branch
 
-**Support(1)**: Available on "wip" branches
+**Support(1)**: Available on "wip*" branches
 
 | Devices                                                                                                                                                                               | Kernel porting    | GPIO           | UART                      | I2C (Master)             | SPI                  | Flash                     | System Timer          | System Power Management   | Clock control        | DTC            | TRNG (Entropy)   | CAN                     | Flash (OSPI)   | SDHC                  | Flash (QSPI)   | ADC            | PWM                  | Counter           | USB-FS (Device)   | USB-FS (Host)   | USB-HS (Device)   | USB-HS (Host)   | MIPI-DSI       | Ethernet       | IPM            |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------|:---------------|:--------------------------|:-------------------------|:---------------------|:--------------------------|:----------------------|:--------------------------|:---------------------|:---------------|:-----------------|:------------------------|:---------------|:----------------------|:---------------|:---------------|:---------------------|:------------------|:------------------|:----------------|:------------------|:----------------|:---------------|:---------------|:---------------|
@@ -34,7 +34,7 @@ Welcome to the zephyr wiki!
 | [EK-RA2A1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra2a1-evaluation-kit-ra2a1-mcu-group)                                             | -                 | **Support**    | **Support** - SCI-UART    | Planning - IIC Master    | **Support** - SPI    | Planning                  | Planning - AGT        | Planning  - LPM           | **Support** - CGC    | Planning       | Planning         | Planning                | -              | -                     | -              | Planning       | **Support(1)** - GPT | **Support** - AGT | Planning          | -               | -                 | -               | -              | -              | -              |
 | [EK-RA2L1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra2l1-evaluation-kit-ra2l1-mcu-group)                                             | -                 | Planning       | Planning - SCI-UART       | Planning - IIC Master    | Planning             | Planning                  | Planning - AGT        | Planning  - LPM           | Planning - CGC       | Planning       | Planning         | Planning                | -              | -                     | -              | Planning       | Planning             | Planning          | -                 | -               | -                 | -               | -              | -              | -              |
 | [RZ/G3S_SMARC](https://www.renesas.com/en/products/microcontrollers-microprocessors/rz-mpus/rzg3s-evkit-evaluation-board-kit-rzg3s-mpu)                                               | -                 | Planning       | Planning - SCIF-UART      | Planning - IIC Master    | Planning - SPI       | -                         | Planning - GTM        | -                         | Planning - CPG       | -              | -                | Planning - CAN_FD       | -              | Planning              | Planning       | Planning       | Planning - GPT       | Planning - GTM    | Planning          | Planning        | Planning          | Planning        | -              | Planning       | Planning - MHU |
-| [RSKRX130](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx130-512kb-starter-kit-renesas-starter-kit-rx130-512kb)        | **Support(1)**    | **Support(1)** | **Support(1)**            | Planning - IIC Master    | Planning             | Planning                  | **Support(1)**        | Planning                  | **Support(1)**       | Planning       | -                | -                       | -              | -                     | -              | Planning       | Planning             | -                 | -                 | -               | -                 | -               | -              | -              | -              |
+| [RSKRX130](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx130-512kb-starter-kit-renesas-starter-kit-rx130-512kb) | **Support(1)** | **Support(1)** | **Support(1)** | **Support(1)** |  **Support(1)**  | Planning | **Support(1)** | Planning | **Support(1)**  |  Planning | - | -  | - | - | - | Planning | **Support(1)** | - | - | - | - | - | - | - | - |
 
 
 - **Repository branches information**
@@ -47,7 +47,8 @@ Welcome to the zephyr wiki!
 | ra8-support-1.2 | Support EK_RA8M1 and UART only - **Merged with zephyrproject-rtos/zephyr** |
 | wip_ra | Work in progress for RA platforms. Contain latest supports for RA platforms. It included modules under review in Pull Request (PR). Branch will be maintained on Friday by bi-weekly |
 | rzg3s-support-1.1 | Support RZG3S-SMARC with GPIO and UART only |
-| upstream/rx_zephyr_support_PR1.1 | Support for RSKRX130 (RX architecture, GPIO, UART, System timer and Clock control) |
+| upstream/rx_zephyr_support_PR1.1 | Upstream branch, basic support for RX architecture: <br> + Support for Renesas RX architecture on Zephyr <br> + RX130 SoC and RSKRX130 board support for RX SoC <br> + Serial interface driver support (SCI UART) <br> + Pinctrl driver support for RX SoC <br> + GPIO driver support for RX SoC <br> + Clock control driver support for RX SoC |
+| wip/rx_support_alpha1.2 | New feature update for RSKRX130 board: <br> + Add 64-bit system timer feature <br> + Add tickless capable system timer <br> + Support I2C driver (Master mode) for RX SoC <br> + Support SPI driver for RX SoC <br> + Support PWM driver for RX SoC <br> + Add support external interrupt configuration feature for GPIO for RX SoC |
 
 - **Getting Started:**
 
@@ -100,13 +101,13 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
         `west update`
 
    * Export a Zephyr CMake package. This allows CMake to automatically load boilerplate code required for building Zephyr applications
-  
+
         `west zephyr-export`
 
-   * Install additional Python dependencies 
+   * Install additional Python dependencies
 
         `pip3 install --user -r ~/zephyrproject/zephyr/scripts/requirements.txt`
-  
+
 5. Install the Zephyr SDK
 
    * Download and verify the Zephyr SDK bundle
@@ -172,7 +173,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
       Currently Zephyr SDK is not supported we need to install GCC for RX tool chain separately:
 
       * Download and install GCC for RX v8.3.0.202405 toolchain:
-  
+
                   https://llvm-gcc-renesas.com/rx-download-toolchains/
 
       * Set env variable:
@@ -208,7 +209,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
    * UART (echo_bot)
 
         https://docs.zephyrproject.org/latest/samples/drivers/uart/echo_bot/README.html
-   
+
         `cd ~/zephyrproject/zephyr`
 
         `west build -p always -b ek_ra8m1 samples/drivers/uart/echo_bot`
@@ -218,7 +219,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
    * SPI (SPI bitbang)
 
         https://docs.zephyrproject.org/latest/samples/drivers/spi_bitbang/README.html
-   
+
         `cd ~/zephyrproject/zephyr`
 
         `west build -p always -b ek_ra8m1 samples/drivers/spi_bitbang`
@@ -259,6 +260,8 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
    * [RZG3S_SMARC](https://github.com/renesas/zephyr/wiki/RZG3S_SMARC-Hardware-connection)
 
+   * [RSKRX130](https://gitlab.eng.renesas.com/ra-zephyr-bsp-dev/zephyr/-/wikis/Home/RSKRX130-Hardware-connection)
+
 - **[Special topic for DTC](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC)**
 
 - **Limitations**
@@ -273,7 +276,7 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
          1. clock_control_on()
          2. clock_control_off()
          3. clock_control_get_rate()
-  
+
       * RSIP (TRNG - Entropy) only supports API: entropy_get_entropy()
 
 - **Related Links & Contact Information**
@@ -301,5 +304,5 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 | July 31, 2024 | - Add "ra8-support-1.3-integrated" branch as backup branch of "ra8-support-PR1.3", "ra8-support-PR1.3" is now change to only support for the RA8D1 and RA8T1 board support on Zephyr for upstreaming purpose |
 | October 23, 2024 | - Add "wip_ra" branch which is integrated branch for work in progress (under review in PR) of RA platforms |
 | November 12, 2024 | Add "rzg3s-support-1.1" branch which minimal support for RZ/G3S_SMARC (GPIO, UART) |
-| November 18, 2024 | Add "upstream/rx_zephyr_support_PR1.1" branch which minimal support for RSKRX130 |
-| November 30, 2024 | Update "wip_ra" branch which synchronize with "main" branch and add new support for: <br>+ EK-RA4M1 board. <br>+ Entropy (TRNG) on EK-RA6M1, EK-RA6M2 and EK-RA6M3. <br>+ CAN on EK-RA6E2, FPB-RA6E2 and EK-RA4E2. <br>+ OSPI Flash on EK-RA8M1 and EK-RA8D1. <br>+ SDHC on EK-RA8M1, EK-RA8D1 and MCK-RA8T1. <br>+ ADC on RA6 boards and EK-RA4E2, EK-RA4M2, EK-RA4M3 and EK-RA4W1. <br>+ PWM (GPT) on RA6 and RA4 boards (except EK-RA4M1) and EK-RA2A1. <br>+ I2C on EK-RA4M2, EK-RA4M3, EK-RA4W1 and EK-RA2A1. |
+| November 18, 2024 | Add branch "upstream/rx_zephyr_support_PR1.1" with below support: <br> + Add support for Renesas RX architecture on Zephyr <br> + RX130 SoC and RSKRX130 board support for RX SoC <br> + Serial interface driver support (SCI UART) <br> + Pinctrl driver support for RX SoC <br> + GPIO driver support for RX SoC <br> + Clock control driver support for RX SoC|
+| December 23, 2024 | Add support branch "wip/rx_support_alpha1.2" branch with below support for RSK-RX130 board <br> + Add 64-bit system timer feature <br> + Add tickless capable system timer <br> + Support I2C driver (Master mode) for RX SoC <br> + Support SPI driver for RX SoC <br> + Support PWM driver for RX SoC <br> + Add support external interrupt configuration feature for GPIO for RX SoC |
