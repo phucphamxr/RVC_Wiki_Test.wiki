@@ -53,7 +53,7 @@ SPI bitbang: Loopback for MISO and MOSI
       	status = "okay";
       };
       
-      &gpio7 {
+      &ioport7 {
       	status = "okay";
       };
 
