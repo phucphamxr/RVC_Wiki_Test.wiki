@@ -28,6 +28,32 @@ Loopback for TXD and RXD
 
 SPI bitbang: Loopback for MISO and MOSI
 
+* Note: SPI bitbang doesn't support as default. It requires to add overlay and conf files:
+
+  samples/drivers/spi_bitbang/boards/mck_ra8t1.conf
+
+      CONFIG_STDOUT_CONSOLE=y
+      CONFIG_SPI=y
+      CONFIG_SPI_B_INTERRUPT=y
+      CONFIG_SPI_B_RA_DTC=y
+      CONFIG_LOG=y
+
+  samples/drivers/spi_bitbang/boards/mck_ra8t1.overlay
+
+       spibb0: &spi0 {
+      	rx-dtc;
+      	tx-dtc;
+      	compatible = "renesas,ra-spi-b";
+      	pinctrl-0 = <&spi0_default>;
+      	pinctrl-names = "default";
+      	cs-gpios = <&gpio2 4 GPIO_ACTIVE_LOW>;
+      	status = "okay";
+      };
+      
+      &gpio2 {
+      	status = "okay";
+      };
+
 zTest (tests/drivers/spi/spi_loopback): Loopback for MISO and MOSI
 
 Loopback for MISO and MOSI
