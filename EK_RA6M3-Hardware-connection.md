@@ -10,13 +10,13 @@ Followings are hardware connection for EK_RA6M3, for more detail, please visit [
 
 <img  width="845" alt="EK_RA6M3_Debug_Connection" src="https://github.com/user-attachments/assets/d29edd9f-1045-4922-8c95-5347991ecb5d">
 
-- **Hardware connection for UART samples**
+## **Hardware connection for UART samples**
 
-echo_bot (samples/drivers/uart/echo_bot): No additional connection.
+echo_bot (`samples/drivers/uart/echo_bot`): No additional connection.
 
-zTest (tests/drivers/uart/uart_basic_api): No additional connection.
+zTest (`tests/drivers/uart/uart_basic_api`): No additional connection.
 
-zTest (tests/drivers/uart/uart_async_api): Loopback for TXD and RXD
+zTest (`tests/drivers/uart/uart_async_api`): Loopback for TXD and RXD
 
 Loopback for TXD and RXD
 
@@ -25,28 +25,28 @@ Loopback for TXD and RXD
 | EK-RA6M3 | SCI9 | TXD9 | P203 |
 |        |        | RXD9 | P202 |
 
-- **Hardware connection for SPI samples**
+## **Hardware connection for SPI samples**
 
-SPI bitbang: Loopback for MISO and MOSI
+spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
 
-* Note: SPI bitbang doesn't support as default. It requires to add overlay and conf files:
+* Note: The purpose of testing sample SPI bitbang on RA boards is to provide users with an understanding of the RA SPI driver. To test this sample using the SPI hardware IP, you can configure it by adding the overlay and configuration files with the following content:
 
-  samples/drivers/spi_bitbang/boards/ek_ra8d1.conf
+  samples/drivers/spi_bitbang/boards/ek_ra6m3.conf
 
       CONFIG_STDOUT_CONSOLE=y
       CONFIG_SPI=y
       CONFIG_SPI_B_INTERRUPT=y
       CONFIG_SPI_B_RA_DTC=y
       CONFIG_LOG=y
+      CONFIG_SPI_BITBANG=n
 
-  samples/drivers/spi_bitbang/boards/ek_ra8d1.overlay
+* Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
+
+  samples/drivers/spi_bitbang/boards/ek_ra6m3.overlay
 
        spibb0: &spi0 {
       	rx-dtc;
       	tx-dtc;
-      	compatible = "renesas,ra-spi-b";
-      	pinctrl-0 = <&spi0_default>;
-      	pinctrl-names = "default";
       	cs-gpios = <&ioport4 14 GPIO_ACTIVE_LOW>;
       	status = "okay";
       };
@@ -55,7 +55,24 @@ SPI bitbang: Loopback for MISO and MOSI
       	status = "okay";
       };
 
-zTest (tests/drivers/spi/spi_loopback): Loopback for MISO and MOSI
+      &port_irq12 {
+      	status = "disabled";
+      };
+
+      &port_irq13 {
+      	status = "disabled";
+      };
+
+Pin function:
+
+| Board | Channel | Pin function | Pin |
+| ------ | ------ | ------ | ------ |
+| EK-RA6M3 | SPI0 | MISO | P410 |
+|        |        | MOSI | P411 |
+|        |        | RSPCK | P412 |
+|        |        | CS | P414 |
+
+zTest (`tests/drivers/spi/spi_loopback`): Loopback for MISO and MOSI
 
 Loopback for MISO and MOSI
 
@@ -64,9 +81,9 @@ Loopback for MISO and MOSI
 | EK-RA6M3 | SPI0 | MISO | P410 |
 |        |        | MOSI | P411 |
 
-- **Hardware connection for I2C sample**
+## **Hardware connection for I2C sample**
 
-zTest (tests/drivers/i2c/i2c_api): Require [GY-271 QMC5883L module](https://www.amazon.in/GY-271-QMC5883L-Electronic-Compass-Magnetic-Field/dp/B09PC55BY9)
+zTest (`tests/drivers/i2c/i2c_api`): Require [GY-271 QMC5883L module](https://www.amazon.in/GY-271-QMC5883L-Electronic-Compass-Magnetic-Field/dp/B09PC55BY9)
 
 Connections:
 
