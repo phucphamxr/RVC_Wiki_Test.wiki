@@ -42,7 +42,7 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
       CONFIG_LOG=y
       CONFIG_SPI_BITBANG=n
 
-* Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
+   * Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
 
   samples/drivers/spi_bitbang/boards/ek_ra8d1.overlay
 
@@ -59,23 +59,14 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
       	status = "okay";
       };
 
-Pin function:
-
-| Board | Channel | Pin function | Pin |
-| ------ | ------ | ------ | ------ |
-| EK-RA8D1 | SPI1 | MISO | P410 |
-|        |        | MOSI | P411 |
-|        |        | RSPCK | P412 |
-|        |        | CS | P413 |
-
 zTest (`tests/drivers/spi/spi_loopback`): Loopback for MISO and MOSI
 
 Loopback for MISO and MOSI
 
 | Board | Channel | Pin function | Pin |
 | ------ | ------ | ------ | ------ |
-| EK-RA8D1 | SPI0 | MISO0 | P700 |
-|        |        | MOSI0 | P701 |
+| EK-RA8D1 | SPI0 | MISO0 | P410 |
+|        |        | MOSI0 | P411 |
 
 ## **Hardware connection for I2C sample**
 
