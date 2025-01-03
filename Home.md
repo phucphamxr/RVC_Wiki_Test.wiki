@@ -216,11 +216,16 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
         `west flash`
 
-   * SPI (tests/drivers/spi/spi_loopback)
+   * SPI (SPI bitbang)
+
+        * Note: In this case, SPI bitbang will NOT demonstrate for the bitbang SPI driver (Software-Driven GPIO method). It is re-used to demonstrate for SPI driver.
+          Refer to Hardware connection of each board to add additional config and overlay files. These modified configurations will replace the SPI bitbang driver with the RA SPI driver for hardware-based SPI communication.
+
+        https://docs.zephyrproject.org/latest/samples/drivers/spi_bitbang/README.html
 
         `cd ~/zephyrproject/zephyr`
 
-        `west build -p always -b ek_ra8m1 tests/drivers/spi/spi_loopback`
+        `west build -p always -b ek_ra8m1 samples/drivers/spi_bitbang`
 
         `west flash`
 
