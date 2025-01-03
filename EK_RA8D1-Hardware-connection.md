@@ -49,8 +49,8 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
        spibb0: &spi1 {
       	rx-dtc;
       	tx-dtc;
-        pinctrl-0 = <&spi0_default>;
-        pinctrl-names = "default";
+      	pinctrl-0 = <&spi0_default>;
+      	pinctrl-names = "default";
       	cs-gpios = <&ioport4 13 GPIO_ACTIVE_LOW>;
       	status = "okay";
       };
