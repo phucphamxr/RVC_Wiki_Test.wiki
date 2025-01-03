@@ -13,11 +13,11 @@ Followings are hardware connection for EK_RA8M1, for more detail, please visit [
 
 ## **Hardware connection for UART samples**
 
-echo_bot: No additional connection.
+echo_bot (`samples/drivers/uart/echo_bot`): No additional connection.
 
-zTest (tests/drivers/uart/uart_basic_api): No additional connection.
+zTest (`tests/drivers/uart/uart_basic_api`): No additional connection.
 
-zTest (tests/drivers/uart/uart_async_api): Loopback for TXD and RXD
+zTest (`tests/drivers/uart/uart_async_api`): Loopback for TXD and RXD
 
 Loopback for TXD and RXD
 
@@ -28,8 +28,8 @@ Loopback for TXD and RXD
 
 ## **Hardware connection for SPI samples**
 
-spi_bitbang: Loopback for MISO and MOSI
-* Note: The purpose of testing sample SPI bitbang on RA boards is to provide users with an understanding of the RA SPI driver. To test this sample using the SPI hardware IP, you can configure it by adding the overlay and configuration files with the following content:
+spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
+* Note: The purpose of testing sample `spi_bitbang` on RA boards is to provide users with an understanding of the RA SPI driver. To test this sample using the SPI hardware IP, you can configure it by adding the overlay and configuration files with the following content:
 
   samples/drivers/spi_bitbang/boards/ek_ra8m1.conf
 
@@ -40,7 +40,7 @@ spi_bitbang: Loopback for MISO and MOSI
       CONFIG_LOG=y
       CONFIG_SPI_BITBANG=n
 
-* Note: We have to disable the CONFIG_SPI_BITBANG since we use SPI hardware IP to test spi_bitbang.
+* Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
 
   samples/drivers/spi_bitbang/boards/ek_ra8m1.overlay
 
@@ -64,7 +64,7 @@ Pin function:
 |        |        | RSPCK | P412 |
 |        |        | CS | P413 |
 
-zTest (tests/drivers/spi/spi_loopback): Loopback for MISO and MOSI
+zTest (`tests/drivers/spi/spi_loopback`): Loopback for MISO and MOSI
 
 Loopback for MISO and MOSI
 
@@ -75,7 +75,7 @@ Loopback for MISO and MOSI
 
 ## **Hardware connection for I2C sample**
 
-zTest (tests/drivers/i2c/i2c_api): Require [GY-271 QMC5883L module](https://www.amazon.in/GY-271-QMC5883L-Electronic-Compass-Magnetic-Field/dp/B09PC55BY9)
+zTest (`tests/drivers/i2c/i2c_api`): Require [GY-271 QMC5883L module](https://www.amazon.in/GY-271-QMC5883L-Electronic-Compass-Magnetic-Field/dp/B09PC55BY9)
 
 Connections:
 
