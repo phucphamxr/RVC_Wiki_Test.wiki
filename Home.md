@@ -216,13 +216,11 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
         `west flash`
 
-   * SPI (SPI bitbang)
-
-        https://docs.zephyrproject.org/latest/samples/drivers/spi_bitbang/README.html
+   * SPI (tests/drivers/spi/spi_loopback)
 
         `cd ~/zephyrproject/zephyr`
 
-        `west build -p always -b ek_ra8m1 samples/drivers/spi_bitbang`
+        `west build -p always -b ek_ra8m1 tests/drivers/spi/spi_loopback`
 
         `west flash`
 
