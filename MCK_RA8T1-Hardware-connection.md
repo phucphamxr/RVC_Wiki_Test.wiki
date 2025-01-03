@@ -39,7 +39,7 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
       CONFIG_LOG=y
       CONFIG_SPI_BITBANG=n
 
-* Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
+   * Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
 
   samples/drivers/spi_bitbang/boards/mck_ra8t1.overlay
 
@@ -53,15 +53,6 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
       &ioport2 {
       	status = "okay";
       };
-
-Pin function:
-
-| Board | Channel | Pin function | Pin |
-| ------ | ------ | ------ | ------ |
-| MCK-RA8T1 | SPI0 | MISO0 | P313 |
-|        |        | MOSI0 | P202 |
-|        |        | RSPCK | P203 |
-|        |        | CS | P204 |
 
 zTest (`tests/drivers/spi/spi_loopback`): Loopback for MISO and MOSI
 
