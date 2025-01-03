@@ -47,7 +47,7 @@ SPI bitbang: Loopback for MISO and MOSI
       	compatible = "renesas,ra-spi-b";
       	pinctrl-0 = <&spi1_default>;
       	pinctrl-names = "default";
-      	cs-gpios = <&gpio4 13 GPIO_ACTIVE_LOW>;
+      	cs-gpios = <&ioport4 13 GPIO_ACTIVE_LOW>;
       	status = "okay";
       };
 
