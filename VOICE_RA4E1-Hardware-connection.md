@@ -23,6 +23,8 @@ Loopback for TXD and RXD
 
 - **Hardware connection for USB samples**
 
+<img width="854" alt="voice_ra4e1_hw_connection" src="https://github.com/user-attachments/assets/841754e3-50ac-4512-8540-3467b77ddf4d" />
+
 USB Mass Storage (usbsamples/subsys/usb/mass)
 
     west build -p always -b voice_ra4e1 samples/subsys/usb/mass -DCONF_FILE=usbd_next_prj.conf -DDTC_OVERLAY_FILE=ramdisk.overlay
