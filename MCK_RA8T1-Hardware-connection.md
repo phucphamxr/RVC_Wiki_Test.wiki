@@ -46,7 +46,7 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
        spibb0: &spi0 {
       	rx-dtc;
       	tx-dtc;
-      	cs-gpios = <&gpio2 4 GPIO_ACTIVE_LOW>;
+      	cs-gpios = <&ioport2 4 GPIO_ACTIVE_LOW>;
       	status = "okay";
       };
       
