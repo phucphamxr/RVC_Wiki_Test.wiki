@@ -47,7 +47,7 @@ Welcome to the zephyr wiki!
 | ra8-support-PR1.3-integrated | Support RA8 devices and drivers described in Support RA MCU Devices & Drivers <br>**Jul 31:** <br>- **Restructure with ra8-support-1.2 after it merged into zephyrproject-rtos** <br>- **Add support for I2C driver (master)** <br>- **Fix SPI bitbang's issue in EK_RA8D1 and MCK_RA8T1**|
 | ra8-support-PR1.3 | Zephyr RTOS upstream branch <br> **Jul 31:** <br> - Add basic support for EK-RA8D1 and MCK-RA8T1 boards |
 | ra8-support-1.2 | Support EK_RA8M1 and UART only - **Merged with zephyrproject-rtos/zephyr** |
-| wip_ra | Work in progress for RA platforms. Contain latest supports for RA platforms. It included modules under review in Pull Request (PR). Branch will be maintained on Friday by bi-weekly |
+| wip_ra | Work in progress for RA platforms. Contain latest supports for RA platforms. It included modules under review in Pull Request (PR). |
 | rzg3s-support-1.1 | Support RZG3S-SMARC with GPIO and UART only |
 | upstream/rx_zephyr_support_PR1.1 | Upstream branch, basic support for RX architecture: <br> + Support for Renesas RX architecture on Zephyr <br> + RX130 SoC and RSKRX130 board support for RX SoC <br> + Serial interface driver support (SCI UART) <br> + Pinctrl driver support for RX SoC <br> + GPIO driver support for RX SoC <br> + Clock control driver support for RX SoC |
 | wip/rx_support_alpha1.2 | New feature update for RSKRX130 board: <br> + Add 64-bit system timer feature <br> + Add tickless capable system timer <br> + Support I2C driver (Master mode) for RX SoC <br> + Support SPI driver for RX SoC <br> + Support PWM driver for RX SoC <br> + Add support external interrupt configuration feature for GPIO for RX SoC |
