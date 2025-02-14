@@ -1,4 +1,4 @@
-Followings are hardware connection for EK_RA8D1, for more detail, please visit [EK-RA8D1 - Quick Start Guide](https://www.renesas.com/us/en/document/qsg/ek-ra8d1-quick-start-guide) and [EK-RA8D1 v1 - User's Manual](https://www.renesas.com/us/en/document/mat/ek-ra8d1-v1-user-manual)
+Followings are hardware connection and test samples for EK_RA8D1, for more detail on 1st setup hardware connection, please visit [EK-RA8D1 - Quick Start Guide](https://www.renesas.com/us/en/document/qsg/ek-ra8d1-quick-start-guide) and [EK-RA8D1 v1 - User's Manual](https://www.renesas.com/us/en/document/mat/ek-ra8d1-v1-user-manual)
 
 **Use Debug On-Board**
 
@@ -80,3 +80,131 @@ Connections:
 | SCL | P512 (SCL1) |
 | SDA | P511 (SDA1) |
 | DDBY | \- |
+
+## **Hardware connection for Flash samples**
+
+zTest (`tests/drivers/flash/common`): No additional connection.
+
+## **Hardware connection for Entropy samples**
+
+zTest (`tests/drivers/entropy/api`): No additional connection.
+
+## **Hardware connection for can samples**
+
+zTest (`tests/drivers/can/api`): No additional connection.
+
+zTest (`tests/drivers/can/timing`): No additional connection.
+
+zTest (`tests/subsys/canbus/isotp/conformance`): No additional connection.
+
+zTest (`tests/subsys/canbus/isotp/implementation`): No additional connection.
+
+## **Hardware connection for ospi samples**
+
+spi_flash (`samples/drivers/spi_flash`): No additional connection.
+
+jesd216 (`samples/drivers/jesd216`): No additional connection.
+
+## **Hardware connection for SDHC samples**
+
+Require: PMOD SD (https://digilent.com/reference/pmod/pmodsd/start)
+
+Connections:
+
+| Board | Channel | Pin | PMOD SD's Pin |
+| ------ | ------ | ------ | ------ |
+| EK-RA8D1 | SDMMC1 | P405 (DAT3) (J51 Pin8) | Pin1 (CS) |
+|        |        | P401 (CMD) (J51 Pin7) | Pin2 (MOSI) |
+|        |        | P402 (DAT0) (J52 Pin15) | Pin3 (MISO) |
+|        |        | P400 (CLK) (J51 Pin10) | Pin4 (SCLK) |
+|        |        | GND | Pin5 (GND) |
+|        |        | +3V3 (VCC) | Pin6 (VCC) |
+|        |        | P403 (DAT1) (J51 Pin9) | Pin7 (DAT1) |
+|        |        | P404 (DAT2) (J57 Pin1) | Pin8 (DAT2) |
+|        |        | P406 (CD) (J51 Pin5) | Pin9 (CD) |
+|        |        | P700 (WP) (J51 Pin6) | Pin10 (WP) |
+
+Please aware that connect PMOD: use short wiring connections (should be shorter than 10cm).
+
+ztest (`tests/drivers/sdhc`): Require "--shield pmod_sd" in build command:
+
+    west build -p always -b ek_ra8d1 --shield pmod_sd tests/drivers/sdhc
+
+ztest (`tests/subsys/sd/sdmmc`): Require "--shield pmod_sd" in build command:
+
+    west build -p always -b ek_ra8d1 --shield pmod_sd tests/subsys/sd/sdmmc
+
+ztest (`tests/drivers/disk/disk_access`): Require "--shield pmod_sd" in build command:
+
+    west build -p always -b ek_ra8d1 --shield pmod_sd tests/drivers/disk/disk_access
+
+ztest (`tests/subsys/fs/ext2`): Require "--shield pmod_sd" in build command:
+
+    west build -p always -b ek_ra8d1 --shield pmod_sd tests/subsys/fs/ext2
+
+fs_sample (`samples/subsys/fs/fs_sample`): Require "--shield pmod_sd" in build command:
+
+    west build -p always -b ek_ra8d1 --shield pmod_sd samples/subsys/fs/fs_sample
+
+## **Hardware connection for ADC samples**
+
+zTest (`tests/drivers/adc/adc_api`): No additional connection.
+
+zTest (`tests/drivers/adc/adc_accuracy_test`): loopback 3V3 and AN000 (P004)
+
+![ADC_HW_Connection](https://github.com/user-attachments/assets/555c9e6f-c4fb-4a71-885f-73130617a3b0)
+
+## **Hardware connection for PWM (GPT) samples**
+
+zTest (`tests/drivers/pwm/pwm_api`): No additional connection.
+
+zTest (`tests/drivers/pwm/pwm_loopback`): Loopback 2 channels (1 PWM output, 1 PMW capture)
+
+| Board | Channel | Pin |  Pin function | Remark |
+| ------ | ------ | ------ | ------ | ------ |
+| EK-RA8D1 | PWM7 | PA07 | GTIOC7A | PWM output |
+|        | PWM9 | P411 | GTIOC9A | PWM capture |
+
+## **Hardware connection for Counter (AGT) samples**
+
+Counter Alarm (`samples/drivers/counter/alarm`): No additional connection.
+
+## **Hardware connection for USB samples**
+
+USB Mass Storage (`samples/subsys/usb/mass`): No additional connection.
+
+    west build -p always -b ek_ra8d1 samples/subsys/usb/mass -DCONF_FILE=usbd_next_prj.conf -DDTC_OVERLAY_FILE=ramdisk.overlay
+
+USB CDC-ACM (`samples/subsys/usb/cdc_acm`): No additional connection.
+
+    west build -p always -b ek_ra8d1 samples/subsys/usb/cdc_acm -DCONF_FILE=usbd_next_prj.conf
+
+ztest (`tests/drivers/udc`): No additional connection.
+
+## **Hardware connection for MIPI-DSI samples**
+
+Connect the MIPI Graphics Expansion Board (included in the kit) to J58 of EK-RA8D1.
+
+Set the configuration switches (SW1) on the EK-RA8D1 board as below:
+
+| SW1-1 PMOD1 | SW1-2 TRACE | SW1-3 CAMERA | SW1-4 ETHA | SW1-5 ETHB | SW1-6 GLCD | SW1-7 SDRAM | SW1-8 I3C |
+| ----------- | ----------- | ------------ | ---------- | ---------- | ---------- | ----------- | --------- |
+|     OFF     |     OFF     |       OFF    |     OFF    |      OFF   |     OFF    |      ON     |    OFF    |
+
+ztest (`tests/drivers/display/display_read_write`): Require "--shield rtkmipilcdb00000be" in build command:
+
+    west build -p always -b ek_ra8d1 --shield rtkmipilcdb00000be tests/drivers/display/display_read_write
+
+LVGL basic sample (`samples/subsys/display/lvgl`): Require "--shield rtkmipilcdb00000be" in build command:
+
+    west build -p always -b ek_ra8d1 --shield rtkmipilcdb00000be samples/subsys/display/lvgl
+
+LVGL demos (`samples/modules/lvgl/demos`): Require information of display shield in build command:
+
+    west build -b ek_ra8d1 samples/modules/lvgl/demos/ -T sample.modules.lvgl.demos.rtkmipilcdb00000be -p
+
+## **Hardware connection for DAC samples**
+
+ztest (`tests/drivers/dac/dac_api`): No additional connection.
+
+DAC (`samples/drivers/dac`): No additional connection.
