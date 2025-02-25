@@ -229,6 +229,12 @@ Counter Alarm (`samples/drivers/counter/alarm`): No additional connection.
   USB shell (`samples/subsys/usb/shell`):
 
       west build -p always -b ek_ra8d1 samples/subsys/usb/shell -DCONF_FILE=device_and_host_prj.conf
+
+    * **Known issue of USB-HS as host:** The USB-HS host cannot work correctly with USB-HS device due to USB Voltage dropping.
+      + Confirmed USB-HS host can work correctly with USB-HS device after remove R83 and R84 resistors. Find R83 & R84 resistors at [EK-RA8D1 v1 - Design Package](https://www.renesas.com/en/document/sch/ek-ra8d1-v1-design-package?r=25452351)
+
+      + USB-HS host can work correctly with USB-FS device.
+
 ## **Hardware connection for MIPI-DSI samples**
 
 Connect the MIPI Graphics Expansion Board (included in the kit) to J58 of EK-RA8D1.
