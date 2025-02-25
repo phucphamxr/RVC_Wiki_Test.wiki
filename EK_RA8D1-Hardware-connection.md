@@ -49,7 +49,7 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
        spibb0: &spi1 {
       	rx-dtc;
       	tx-dtc;
-      	pinctrl-0 = <&spi0_default>;
+      	pinctrl-0 = <&spi1_default>;
       	pinctrl-names = "default";
       	cs-gpios = <&ioport4 13 GPIO_ACTIVE_LOW>;
       	status = "okay";
@@ -171,16 +171,64 @@ Counter Alarm (`samples/drivers/counter/alarm`): No additional connection.
 
 ## **Hardware connection for USB samples**
 
-USB Mass Storage (`samples/subsys/usb/mass`): No additional connection.
+* **USB Device**
 
-    west build -p always -b ek_ra8d1 samples/subsys/usb/mass -DCONF_FILE=usbd_next_prj.conf -DDTC_OVERLAY_FILE=ramdisk.overlay
+  * **USB-FS as device**
 
-USB CDC-ACM (`samples/subsys/usb/cdc_acm`): No additional connection.
+    * Connect J11 to a host PC.
 
-    west build -p always -b ek_ra8d1 samples/subsys/usb/cdc_acm -DCONF_FILE=usbd_next_prj.conf
+    * Configs for jumpers:
 
-ztest (`tests/drivers/udc`): No additional connection.
+      | Board | Jumper | Configurations |
+      | ------ | ------ | ------ |
+      | EK-RA8D1 | J12 | pins 2-3 |
+      |        | J15 | Close |
 
+  * **USB-HS as device**
+
+    * Connect J31 to a host PC
+
+    * Configs for jumpers
+
+      | Board | Jumper | Configurations |
+      | ------ | ------ | ------ |
+      | EK-RA8D1 | J7 | pins 2-3 |
+      |        | J17 | Close |
+
+  USB Mass Storage (`samples/subsys/usb/mass`):
+
+      west build -p always -b ek_ra8d1 samples/subsys/usb/mass -DCONF_FILE=usbd_next_prj.conf -DDTC_OVERLAY_FILE=ramdisk.overlay
+
+  USB CDC-ACM (`samples/subsys/usb/cdc_acm`):
+
+      west build -p always -b ek_ra8d1 samples/subsys/usb/cdc_acm -DCONF_FILE=usbd_next_prj.conf
+
+  ztest (`tests/drivers/udc`):
+
+      west build -p always -b ek_ra8d1 tests/drivers/udc
+
+* **USB Host**
+
+  * **USB-HS as host**
+
+    * Connect J31 to OTG cable (Micro to USB Host (Female)), connect the other end of OTG cable to a USB device
+
+    * Configs for jumpers:
+
+      | Board | Jumper | Configurations |
+      | ------ | ------ | ------ |
+      | EK-RA8D1 | J7 | pins 1-2 |
+      |        | J17 | Open |
+
+    * Set the configuration switches (SW1) on the EK-RA8D1 board as below:
+
+      | SW1-1 PMOD1 | SW1-2 TRACE | SW1-3 CAMERA | SW1-4 ETHA | SW1-5 ETHB | SW1-6 GLCD | SW1-7 SDRAM | SW1-8 I3C |
+      | ----------- | ----------- | ------------ | ---------- | ---------- | ---------- | ----------- | --------- |
+      |     OFF     |     OFF     |       OFF    |     OFF    |      OFF   |     OFF    |      OFF    |    OFF    |
+
+  USB shell (`samples/subsys/usb/shell`):
+
+      west build -p always -b ek_ra8d1 samples/subsys/usb/shell -DCONF_FILE=device_and_host_prj.conf
 ## **Hardware connection for MIPI-DSI samples**
 
 Connect the MIPI Graphics Expansion Board (included in the kit) to J58 of EK-RA8D1.
