@@ -51,7 +51,8 @@ Welcome to the zephyr wiki!
 | wip_ra | Work in progress for RA platforms. Contain latest supports for RA platforms. It included modules under review in Pull Request (PR). |
 | rzg3s-support-1.1 | Support RZG3S-SMARC with GPIO and UART only |
 | upstream/rx_zephyr_support_PR1.1 | Upstream branch, basic support for RX architecture: <br> + Support for Renesas RX architecture on Zephyr <br> + RX130 SoC and RSKRX130 board support for RX SoC <br> + Serial interface driver support (SCI UART) <br> + Pinctrl driver support for RX SoC <br> + GPIO driver support for RX SoC <br> + Clock control driver support for RX SoC |
-| wip/rx_support_alpha1.2 | New feature update for RSKRX130 board: <br> + Add 64-bit system timer feature <br> + Add tickless capable system timer <br> + Support I2C driver (Master mode) for RX SoC <br> + Support SPI driver for RX SoC <br> + Support PWM driver for RX SoC <br> + Add support external interrupt configuration feature for GPIO for RX SoC |
+| wip/rx_support_alpha1.2 | New feature update for RSKRX130 board: <br> + Add 64-bit system timer feature <br> + Add tickless capable system timer <br> + Support I2C driver (Master mode) for RX130  MCU <br> + Support SPI driver for RX130 MCU <br> + Support PWM driver for RX130 MCU <br> + Add support external interrupt configuration feature for GPIO for RX130 MCU |
+| wip/rx_support_1.3 | New feature update for RSKRX130 board: <br> + Change build system to use "cross-compile" <br> + Change board define for RSK-RX130 boards, now it's using board revision <br> + Add support for power management on RX130 <br> + Add driver support for DTC (Data transfer control) on UART, I2C, SPI driver on RX130 <br> + Add support for Device power management on UART, I2C, SPI driver <br> + Add driver support for 12-bit ADC on RX130 <br> + Add driver support for flash controller on RX130 <br> + Add driver support for IWDT (watchdog) on RX130 <br> + Add driver support for LVD on RX130 <br> + Add driver support for CTSU (captive touch) on RX130 |
 
 - **Getting Started:**
 
@@ -183,6 +184,11 @@ For other environments, please visit [Zephyr Getting Started](https://docs.zephy
 
                $ export RXGCC_TOOLCHAIN_PATH=<Path into your installed tool chain>
                $ export ZEPHYR_TOOLCHAIN_VARIANT=rxgcc
+
+       **NOTE:** From after wip/rx_support_1.3
+               
+               $ export ZEPHYR_TOOLCHAIN_VARIANT=cross-compile
+               $ export CROSS_COMPILE=<Path into your installed tool chain>/bin/rx-elf-
 
       * Build blinky sample
 
