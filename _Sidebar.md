@@ -9,4 +9,4 @@
 - [Special topic for DTC(deprecated)](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC-(deprecated))
 - [Run AWS IOT core MQTT sample on EK‐RA8M1](https://github.com/renesas/zephyr/wiki/Run-AWS-IOT-core-MQTT-sample-on-EK%E2%80%90RA8M1)
 - [RZG3S_SMARC Hardware connection](https://github.com/renesas/zephyr/wiki/RZG3S_SMARC-Hardware-connection)
-- [RSKRX130 Hardware Connection](https://github.com/renesas/zephyr/wiki/RSKRX130-Hardware-Connection)
+- [RSKRX130 Hardware Connection](https://github.com/renesas/zephyr/wiki/RSKRX130-Sample-configuration)
