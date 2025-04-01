@@ -6,8 +6,8 @@ Followings are hardware connection for RSKRX130, for more detail, please visit [
 
 - **Hardware connection for GPIO samples**
 
-	- blinky (samples/basic/blinky): No additional connection.
-	- button (samples/basic/button): No additional connection.
+	- [Blinky](https://docs.zephyrproject.org/latest/samples/basic/blinky/README.html) (samples/basic/blinky): No additional connection.
+	- [Button](https://docs.zephyrproject.org/latest/samples/basic/button/README.html) (samples/basic/button): No additional connection.
 	- zTest (tests/drivers/gpio/gpio_basic_api): Loopback for out-gpios and in-gpios
 
 		| Board	           | Pin function | Pin |
@@ -17,7 +17,7 @@ Followings are hardware connection for RSKRX130, for more detail, please visit [
 
 - **Hardware connection for UART samples**
 
-	- echo_bot (samples/drivers/uart/echo_bot): No additional connection.
+	- [echo_bot](https://docs.zephyrproject.org/latest/samples/drivers/uart/echo_bot/README.html) (samples/drivers/uart/echo_bot): No additional connection.
 
 	- zTest (tests/drivers/uart/uart_basic_api): No additional connection.
 
