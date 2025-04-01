@@ -4,16 +4,24 @@ Followings are hardware connection for RSKRX130, for more detail, please visit [
 
 ![RSKRX130_Debug_connection](https://github.com/user-attachments/assets/ad0fb9e9-75aa-470d-80b1-d6c0ac73381e)
 
-- **Hardware connection for GPIO samples**
+* **Hardware connection for GPIO samples**
 
-	- [Blinky](https://docs.zephyrproject.org/latest/samples/basic/blinky/README.html) (samples/basic/blinky): No additional connection.
-	- [Button](https://docs.zephyrproject.org/latest/samples/basic/button/README.html) (samples/basic/button): No additional connection.
-	- zTest (tests/drivers/gpio/gpio_basic_api): Loopback for out-gpios and in-gpios
+  * [Blinky](https://docs.zephyrproject.org/latest/samples/basic/blinky/README.html) (samples/basic/blinky): Simple LED blinky
+    * Build command: `$ west build -b rsk_rx130@512kb -p always samples/basic/blinky`
+    * HW configuration: No additional connection.
 
-		| Board	           | Pin function | Pin |
-		| ---------------  | ------------ | --- |
-		| RSK_RX130_512KB  | out-gpios    | PD1 |
-		|                  | in-gpios     | PD2 |
+  * [Button](https://docs.zephyrproject.org/latest/samples/basic/button/README.html) (samples/basic/button): Simple button test
+    * Build command: `$ west build -b rsk_rx130@512kb -p always samples/basic/button`
+    * HW configuration: No additional connection.
+
+  * zTest (tests/drivers/gpio/gpio_basic_api): Loopback for out-gpios and in-gpios
+    * Build command: `$ west build -b rsk_rx130@512kb -p always samples/basic/button`
+    * HW configuration:
+
+      | Board	           | Pin function | Pin |
+      | ---------------  | ------------ | --- |
+      | RSK_RX130_512KB  | out-gpios    | PD1 |
+      |                  | in-gpios     | PD2 |
 
 - **Hardware connection for UART samples**
 
