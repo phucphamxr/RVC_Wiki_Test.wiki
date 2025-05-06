@@ -99,6 +99,76 @@ zTest (`tests/subsys/canbus/isotp/conformance`): No additional connection.
 
 zTest (`tests/subsys/canbus/isotp/implementation`): No additional connection.
 
+[canopennode](https://docs.zephyrproject.org/latest/samples/modules/canopennode/README.html#canopennode) (`samples/modules/canopennode`): 
+
+  * Hardware requirements:
+
+    1. [OM13099 CAN-FD shield](https://www.nxp.com/products/interfaces/can-transceivers/can-with-flexible-data-rate/dual-can-fd-transceiver-shield:OM13099)
+    2. [PCAN-USB Pro FD: PEAK-System](https://www.peak-system.com/PCAN-USB-Pro-FD.366.0.html?&L=1)
+    3. [Serial cable D-SUB 9-pin female](https://www.digitec.ch/en/s1/product/rnd-electronics-serial-cable-d-sub-9-pin-female-d-sub-9-pin-female-3m-grey-3-m-interface-cable-25009874)
+
+  * Hardware connection:
+
+     ```plaintext
+   	  Board                 OM13099                                                  PCAN-USB
+   	  CTX P401 (J51:7)  --> CAN0_T (J3:4)                                            ---
+   	  CRX P402 (J52:15) --> CAN0_R (J3:2)                                            ---
+   	  VCC (J18:4)       --> 3V3 (J3:12)                                              ---
+   	  5V  (J18:5)       --> 5V  (J3:14)                                              ---
+   	  GND (J18:6)       --> GND (J3:16)                                              ---
+          ---               JP3 close                                                ---
+          ---               JP4 close                                                ---
+          ---               CAN0 (P3:upper) --> Serial cable D-SUB 9-pin female  --> CAN1
+     ```
+
+  * Build guideline:
+
+    1. Update canopenode modules
+
+      ```plaintext
+      west config manifest.project-filter +canopennode
+      west update canopennode
+      ```
+
+    2. Build:
+
+      ```plaintext
+      west build -b ek_ra8d1 samples/modules/canopennode -DCONF_FILE="prj_no_storage.conf" -p
+     ```
+
+  * Test guideline:
+
+    1. Install software dependencies for PC:
+
+      * PCAN driver: [PCAN-View: PEAK-System](https://www.peak-system.com/PCAN-View.242.0.html?&L=1)
+      * python-can and canopen pip packages:
+
+       ```plaintext
+       pip3 install --user canopen python-can
+       ```
+    2. Ensure source the Zephyr workspace environment variable before test
+
+      ```plaintext
+      # Windows (use cmd)
+      > ./zephyr-env.cmd
+   
+      # Linux
+      $ source zephyr-env.sh
+     ```
+
+    3. Create a python can connection setting file placed at workspace:
+
+        %%HOME%%\\zephyrworkspace\\zephyr\\can.ini
+
+        ```plaintext
+        [default]
+        interface = pcan
+        channel = PCAN_USBBUS1
+        bitrate = 125000
+        ```
+    4. Flash and run examples scripts (NMT State Changes, SDO Upload, SDO Download and SDO Mapping) as guideline at [canopennode](https://docs.zephyrproject.org/latest/samples/modules/canopennode/README.html#canopennode)
+
+
 ## **Hardware connection for ospi samples**
 
 spi_flash (`samples/drivers/spi_flash`): No additional connection.
