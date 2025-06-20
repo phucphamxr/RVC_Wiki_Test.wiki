@@ -179,7 +179,7 @@ LVGL demos (`samples/modules/lvgl/demos`): Require information of display shield
 
       west build -b ek_ra8p1/r7ka8p1kflcac/cm85 samples/modules/lvgl/demos/ -T sample.modules.lvgl.demos.rtklcdpar1s00001be -p
 
-## **Hardware connection for ULPT **
+## **Hardware connection for ULPT tests**
 
 ztest (`tests/kernel/timer/timer_api`): Require "-DCONFIG_RENESAS_RA_ULPT_TIMER=y" in build command:
 
@@ -211,12 +211,11 @@ ztest (`tests/kernel/timer/timer_monotonic`):  Require "-DCONFIG_RENESAS_RA_ULPT
 
       west build -b ek_ra8p1/r7ka8p1kflcac/cm85 tests/kernel/timer/timer_monotonic -p -DCONFIG_RENESAS_RA_ULPT_TIMER=y
 
-
-## **Hardware connection for LPM **
+## **Hardware connection for LPM test**
 
 ztest (`tests/subsys/pm/power_mgmt_soc`): No additional connection.
 
-## **Hardware connection for comparator (ACMPHS) **
+## **Hardware connection for comparator (ACMPHS) test and sample**
 
 ztest (`tests/drivers/comparator/gpio_loopback`): Loopback GPIO pin with Analog voltage input pin for comparator (IVCMPn)
 
