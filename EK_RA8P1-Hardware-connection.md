@@ -177,19 +177,39 @@ LVGL demos (`samples/modules/lvgl/demos`): Require information of display shield
 
 * CM85:
 
-      west build -b ek_ra8p1 samples/modules/lvgl/demos/ -T sample.modules.lvgl.demos.rtklcdpar1s00001be -p
+      west build -b ek_ra8p1/r7ka8p1kflcac/cm85 samples/modules/lvgl/demos/ -T sample.modules.lvgl.demos.rtklcdpar1s00001be -p
 
 ## **Hardware connection for ULPT **
 
-ztest (`tests/kernel/timer/timer_api`): No additional connection.
+ztest (`tests/kernel/timer/timer_api`): Require "-DCONFIG_RENESAS_RA_ULPT_TIMER=y" in build command:
 
-ztest (`tests/kernel/timer/timer_behavior`): No additional connection.
+* CM85:
 
-ztest (`tests/kernel/timer/timer_timepoints`): No additional connection.
+      west build -b ek_ra8p1/r7ka8p1kflcac/cm85 tests/kernel/timer/timer_api -p -DCONFIG_RENESAS_RA_ULPT_TIMER=y
 
-ztest (`tests/kernel/timer/timer_error_case`): No additional connection.
+ztest (`tests/kernel/timer/timer_behavior`):  Require "-DCONFIG_RENESAS_RA_ULPT_TIMER=y" in build command:
 
-ztest (`tests/kernel/timer/timer_monotonic`): No additional connection.
+* CM85:
+
+      west build -b ek_ra8p1/r7ka8p1kflcac/cm85 tests/kernel/timer/timer_behavior -p -DCONFIG_RENESAS_RA_ULPT_TIMER=y
+
+ztest (`tests/kernel/timer/timer_timepoints`):  Require "-DCONFIG_RENESAS_RA_ULPT_TIMER=y" in build command:
+
+* CM85:
+
+      west build -b ek_ra8p1/r7ka8p1kflcac/cm85 tests/kernel/timer/timer_timepoints -p -DCONFIG_RENESAS_RA_ULPT_TIMER=y
+
+ztest (`tests/kernel/timer/timer_error_case`):  Require "-DCONFIG_RENESAS_RA_ULPT_TIMER=y" in build command:
+
+* CM85:
+
+      west build -b ek_ra8p1/r7ka8p1kflcac/cm85 tests/kernel/timer/timer_error_case -p -DCONFIG_RENESAS_RA_ULPT_TIMER=y
+
+ztest (`tests/kernel/timer/timer_monotonic`):  Require "-DCONFIG_RENESAS_RA_ULPT_TIMER=y" in build command:
+
+* CM85:
+
+      west build -b ek_ra8p1/r7ka8p1kflcac/cm85 tests/kernel/timer/timer_monotonic -p -DCONFIG_RENESAS_RA_ULPT_TIMER=y
 
 
 ## **Hardware connection for LPM **
