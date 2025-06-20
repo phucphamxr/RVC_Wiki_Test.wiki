@@ -50,7 +50,7 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
 
 * Note: The purpose of testing sample `spi_bitbang` on RA boards is to provide users with an understanding of the RA SPI driver. To test this sample using the SPI hardware IP, you can configure it by adding the overlay and configuration files with the following content:
 
-  samples/drivers/spi_bitbang/boards/ek_ra8p1.conf
+  samples/drivers/spi_bitbang/boards/ek_ra8p1_r7ka8p1kflcac_cm85.conf
 
       CONFIG_STDOUT_CONSOLE=y
       CONFIG_SPI=y
@@ -61,7 +61,7 @@ spi_bitbang (`samples/drivers/spi_bitbang`): Loopback for MISO and MOSI
 
    * Note: We have to disable the `CONFIG_SPI_BITBANG` since we use SPI hardware IP to test `spi_bitbang`.
 
-  samples/drivers/spi_bitbang/boards/ek_ra8p1.overlay
+  samples/drivers/spi_bitbang/boards/ek_ra8p1_r7ka8p1kflcac_cm85.overlay
 
        spibb0: &spi1 {
       	rx-dtc;
