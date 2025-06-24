@@ -3,6 +3,7 @@
 - [EK_RA8M1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA8M1-Hardware-connection)
 - [EK_RA8D1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA8D1-Hardware-connection)
 - [MCK_RA8T1 Hardware connection](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
+- [EK_RA8P1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA8P1-Hardware-connection)
 - [EK_RA6M3 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA6M3-Hardware-connection)
 - [VOICE_RA4E1 Hardware connection](https://github.com/renesas/zephyr/wiki/VOICE_RA4E1-Hardware-connection)
 - [EK_RA4L1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA4L1-Hardware-connection)
