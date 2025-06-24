@@ -138,7 +138,7 @@ Connections:
 |        |        | PD02 (DAT1) (J2 Pin33) | Pin7 (DAT1) |
 |        |        | PD01 (DAT2) (J2 Pin34) | Pin8 (DAT2) |
 |        |        | P306 (CD) (J3 Pin36) | Pin9 (CD) |
-|        |        | P306 (WP) (J3 Pin35) | Pin10 (WP) |
+|        |        | P305 (WP) (J3 Pin35) | Pin10 (WP) |
 
 Please aware that connect PMOD: use short wiring connections (should be shorter than 10cm).
 
