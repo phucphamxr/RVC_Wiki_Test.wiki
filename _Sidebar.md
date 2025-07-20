@@ -1,7 +1,7 @@
 [**Home**](https://github.com/renesas/zephyr/wiki)
 
 ## Getting started guide
-- [Getting started guide](https://github.com/renesas/zephyr/Getting-started-guide)
+- [Getting started guide](https://github.com/renesas/zephyr/wiki/Getting-started-guide)
 
 ## Supported MCU/MPU family
 - [Renesas RA Zephyr Support](https://github.com/renesas/zephyr/wiki/Renesas-RA-Zephyr-Support)
