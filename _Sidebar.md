@@ -1,12 +1,12 @@
 [**Home**](https://github.com/renesas/zephyr/wiki)
 
 ## Getting started guide
-- [Getting started guide](https://github.com/duynguyenxa/renesas/zephyr/Getting-started-guide)
+- [Getting started guide](https://github.com/renesas/zephyr/Getting-started-guide)
 
 ## Supported MCU/MPU family
-- [Renesas RA Zephyr Support](https://github.com/duynguyenxa/renesas/zephyr/Renesas-RA-Zephyr-Support)
-- [Renesas RX Zephyr Support](https://github.com/duynguyenxa/renesas/zephyr/Renesas-RX-Zephyr-Support)
-- [Renesas RZ Zephyr Support](https://github.com/duynguyenxa/renesas/zephyr/Renesas-RZ-Zephyr-Support)
+- [Renesas RA Zephyr Support](https://github.com/renesas/zephyr/Renesas-RA-Zephyr-Support)
+- [Renesas RX Zephyr Support](https://github.com/renesas/zephyr/Renesas-RX-Zephyr-Support)
+- [Renesas RZ Zephyr Support](https://github.com/renesas/zephyr/Renesas-RZ-Zephyr-Support)
 
 ## Samples and Demo Hardware Configuration Reference
 
