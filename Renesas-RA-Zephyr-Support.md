@@ -116,6 +116,4 @@ For on going PR on Zephyr upstream activity regarding Renesas RA MCU series on Z
 
 ## Special sample application
 
-* [AWS MQTT demo application]()
-* [USB CDC ACM demo application]()
-* [lvgl graphic demo application]()
+* [AWS MQTT demo application](https://github.com/renesas/zephyr/wiki/Run-AWS-IOT-core-MQTT-sample-on-EK%E2%80%90RA8M1)
