@@ -66,6 +66,3 @@
 * [RZ/A2M-EVK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZA2M%E2%80%90EVK-Sample-and-Demo-hardware-configuration) <br>
 
 </details>
-
-## Contribution guideline
-- [Policy and guideline for contribution to Zephyr]()
