@@ -1,13 +1,71 @@
-- [Home](https://github.com/renesas/zephyr/wiki)
-- [Getting started guide for Windows environment](https://github.com/renesas/zephyr/wiki/Getting-started-guide-for-Windows-environment)
-- [EK_RA8M1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA8M1-Hardware-connection)
-- [EK_RA8D1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA8D1-Hardware-connection)
-- [MCK_RA8T1 Hardware connection](https://github.com/renesas/zephyr/wiki/MCK_RA8T1-Hardware-connection)
-- [EK_RA8P1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA8P1-Hardware-connection)
-- [EK_RA6M3 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA6M3-Hardware-connection)
-- [VOICE_RA4E1 Hardware connection](https://github.com/renesas/zephyr/wiki/VOICE_RA4E1-Hardware-connection)
-- [EK_RA4L1 Hardware connection](https://github.com/renesas/zephyr/wiki/EK_RA4L1-Hardware-connection)
-- [Special topic for DTC(deprecated)](https://github.com/renesas/zephyr/wiki/Special-topic-for-DTC-(deprecated))
-- [Run AWS IOT core MQTT sample on EK‐RA8M1](https://github.com/renesas/zephyr/wiki/Run-AWS-IOT-core-MQTT-sample-on-EK%E2%80%90RA8M1)
-- [RZG3S_SMARC Hardware connection](https://github.com/renesas/zephyr/wiki/RZG3S_SMARC-Hardware-connection)
-- [RSKRX130 Sample configuration](https://github.com/renesas/zephyr/wiki/RSKRX130-Sample-configuration)
+[**Home**](https://github.com/renesas/zephyr/wiki)
+
+## Getting started guide
+- [Getting started guide](https://github.com/duynguyenxa/renesas/zephyr/Getting-started-guide)
+
+## Supported MCU/MPU family
+- [Renesas RA Zephyr Support](https://github.com/duynguyenxa/renesas/zephyr/Renesas-RA-Zephyr-Support)
+- [Renesas RX Zephyr Support](https://github.com/duynguyenxa/renesas/zephyr/Renesas-RX-Zephyr-Support)
+- [Renesas RZ Zephyr Support](https://github.com/duynguyenxa/renesas/zephyr/Renesas-RZ-Zephyr-Support)
+
+## Samples and Demo Hardware Configuration Reference
+
+<details>
+<summary>RA Sample and Demo Hardware configuration</summary>
+
+* [EK-RA8M1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8M1-Sample-and-Demo-Hardware-configuration) <br>
+* [EK-RA8D1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8D1-Sample-and-Demo-Hardware-configuration) <br>
+* [MCK-RA8T1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/MCK%E2%80%90RA8T1-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA6M1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA6M1-Sample-and-demo-Hardware-configuration) <br>
+* [EK-RA6M2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA6M2-Sample-and-demo-Hardware-configuration) <br>
+* [EK-RA6M3 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA6M3-Sample-and-Demo-Hardware-configuration) <br>
+* [EK-RA6M4 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA6M4-Sample-and-demo-Hardware-configuration) <br>
+* [EK-RA6M5 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA6M5-Sample-and-demo-Hardware-configuration) <br>
+* [FPB-RA6E1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RA6E1-Sample-and-demo-Hardware-configuration) <br>
+* [FPB-RA6E2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RA6E2-Sample-and-demo-Hardware-configuration) <br>
+* [EK-RA6E2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA6E2-Sample-and-demo-Hardware-configuration) <br>
+* [FPB-RA4E1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RA4E1-Sample-and-Demo-hardware-configuration) <br>
+* [Voice-RA4E1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/Voice%E2%80%90RA4E1-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4E2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4E2-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4L1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4L1-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4M1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M1-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4M2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M2-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4M3 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M3-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4W1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4W1-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA2A1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA2A1-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA2L1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA2L1-Sample-and-Demo-hardware-configuration) <br>
+* [AWS MQTT demo application]() <br>
+* [USB CDC ACM demo application]() <br>
+* [lvgl graphic demo application]() <br>
+
+</details>
+
+<details>
+<summary>RX Sample and Demo Hardware configuration</summary>
+
+* [RSK-RX130-512KB Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RSKRX130-Sample-configuration) <br>
+* [EK-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RX261-Sample-Configuration) <br>
+* [FPB-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RX261-Sample-Configuration)
+
+</details>
+
+<details>
+<summary>RZ Sample and Demo Hardware configuration</summary>
+
+* [RZ/V2H-EVK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZV2H%E2%80%90EVK-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/V2N-EVK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZV2N%E2%80%90EVK-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/V2L-SMARC Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZV2L%E2%80%90SMARC-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/N2L-RSK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZN2L%E2%80%90RSK-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/T2M-RSK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZT2M%E2%80%90RSK-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/T2L-RSK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZT2L%E2%80%90RSK-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/G3S-SMARC Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZG3S%E2%80%90SMARC-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/G2L-SMARC Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZG2L%E2%80%90SMARC-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/G2LC-SMARC Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZG2LC%E2%80%90SMARC-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/G2UL-SMARC Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZG2UL%E2%80%90SMARC-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/A3UL-SMARC Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZA3UL%E2%80%90SMARC-Sample-and-Demo-hardware-configuration) <br>
+* [RZ/A2M-EVK Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RZA2M%E2%80%90EVK-Sample-and-Demo-hardware-configuration) <br>
+
+</details>
+
+## Contribution guideline
+- [Policy and guideline for contribution to Zephyr]()
