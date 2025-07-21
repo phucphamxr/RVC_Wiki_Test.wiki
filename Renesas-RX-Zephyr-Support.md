@@ -11,8 +11,8 @@ The following content in this page describe current Zephyr support status for Re
 
 | Device name | Status | Samples and demo Hardware connection|
 | ----------- | ------ | ---------------- |
-| [EK-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ek-rx261-evaluation-kit-rx261-mcu-group) | **In-progress contribution** to Zephyr main repo <br> **WIP branch available**, detail information are described in the next part <br> | [EK-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RX261-Sample-Configuration) |
-| [FPB-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/fpb-rx261-fast-prototyping-board-rx261-mcu-group) | **In-progress contribution** to Zephyr main repo <br> **WIP branch available**, detail information are described in the next part <br> | [FPB-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RX261-Sample-Configuration) |
+| [EK-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ek-rx261-evaluation-kit-rx261-mcu-group) | **In-progress contribution** to Zephyr main repo [#90708](https://github.com/zephyrproject-rtos/zephyr/pull/90708) <br> **WIP branch available**, detail information are described in the next part <br> | [EK-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RX261-Sample-Configuration) |
+| [FPB-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/fpb-rx261-fast-prototyping-board-rx261-mcu-group) | **In-progress contribution** to Zephyr main repo [#90708](https://github.com/zephyrproject-rtos/zephyr/pull/90708) <br> **WIP branch available**, detail information are described in the next part <br> | [FPB-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RX261-Sample-Configuration) |
 | [RSK-RX130](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx130-512kb-starter-kit-renesas-starter-kit-rx130-512kb)   | Available on Zephyr main repository <br> [EK-RA8M1 Zephyr documentation](https://docs.zephyrproject.org/latest/boards/renesas/rsk_rx130/doc/index.html) | [RSK-RX130-512KB Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RSKRX130-Sample-configuration) |
 | QEMU RX     | Available on Zephyr main repository <br> [EK-RA8M1 Zephyr documentation](https://docs.zephyrproject.org/latest/boards/qemu/rx/doc/index.html) | |
 
@@ -24,7 +24,16 @@ Renesas HW IP| Mapping to Zephyr | Status | Board |
 | I/O Ports | [GPIO](https://docs.zephyrproject.org/latest/hardware/peripherals/gpio.html)| *Available*| RSK-RX130 |
 | SCI (UART) | [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html)| *Available*| QEMU RX |
 | CGC | [Clock control](https://docs.zephyrproject.org/latest/hardware/peripherals/clock_control.html)| *Available* | All available devices |
-| CMT | [System Timer](https://docs.zephyrproject.org/latest/doxygen/html/group__clock__apis.html)| *Available* | RSK-RX130, QEMU RX |
+| CMT | [System Timer](https://docs.zephyrproject.org/latest/doxygen/html/group__timer__apis.html)| *Available* | RSK-RX130, QEMU RX |
+| MTU | [PWM](https://docs.zephyrproject.org/latest/hardware/peripherals/pwm.html)| *Available* | RSK-RX130 |
+| RI2C | [I2C](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html) | *Available* | RSK-RX130 |
+| RSPI | [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html) | *Available* | RSK-RX130 |
+| ADC | [ADC](https://docs.zephyrproject.org/latest/hardware/peripherals/adc.html) | In-progress review in upstream Zephyr repo [#90203](https://github.com/zephyrproject-rtos/zephyr/pull/90203) <br> Available in WIP branch | RSK-RX130 |
+| Flash controller | [Flash](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html) | In-progress review in upstream repo [#89637](https://github.com/zephyrproject-rtos/zephyr/pull/89637)<br> Available in WIP branch  | RSK-RX130 |
+| WDT | [Watchdog](https://docs.zephyrproject.org/latest/hardware/peripherals/watchdog.html) | In-progress review in upstream repo [#89914](https://github.com/zephyrproject-rtos/zephyr/pull/89914) <br> Available in WIP branch  | RSK-RX130 |
+| DTC | - | Available in WIP branch | RSK-RX130 |
+| LVD | - | Available in WIP branch | RSK-RX130 |
+| LPC | - | Available in WIP branch | RSK-RX130 |
 
 ## Build and Flash guideline
 
@@ -61,6 +70,4 @@ Following step are required for build and flashing Zephyr binary image to RX boa
 
 | Branch name | Information |
 | ------ | ------ |
-| [upstream/rx_zephyr_support_PR1.1](https://github.com/renesas/zephyr/tree/upstream/rx_zephyr_support_PR1.1) | Upstream branch, basic support for RX architecture: <br> + Support for Renesas RX architecture on Zephyr <br> + RX130 SoC and RSKRX130 board support for RX SoC <br> + Serial interface driver support (SCI UART) <br> + Pinctrl driver support for RX SoC <br> + GPIO driver support for RX SoC <br> + Clock control driver support for RX SoC |
-| [wip/rx_support_alpha1.2](https://github.com/renesas/zephyr/tree/wip/rx_support_alpha1.2) | New feature update for RSKRX130 board: <br> + Add 64-bit system timer feature <br> + Add tickless capable system timer <br> + Support I2C driver (Master mode) for RX130  MCU <br> + Support SPI driver for RX130 MCU <br> + Support PWM driver for RX130 MCU <br> + Add support external interrupt configuration feature for GPIO for RX130 MCU |
-| [wip/rx_support_1.3](https://github.com/renesas/zephyr/tree/wip/rx_support_1.3) | New feature update for RSKRX130 board: <br> + Change build system to use "cross-compile" <br> + Change board define for RSK-RX130 boards, now it's using board revision <br> + Add support for power management on RX130 <br> + Add driver support for DTC (Data transfer control) on UART, I2C, SPI driver on RX130 <br> + Add support for Device power management on UART, I2C, SPI driver <br> + Add driver support for 12-bit ADC on RX130 <br> + Add driver support for flash controller on RX130 <br> + Add driver support for IWDT (watchdog) on RX130 <br> + Add driver support for LVD on RX130 <br> + Add driver support for CTSU (captive touch) on RX130 |
+| [wip_rx](https://github.com/renesas/zephyr/tree/wip_rx) | Summarize of feature added in this milestone for RX Zephyr: <br> + Update base to Zephyr v4.2.0-rc1 <br> + EK-RX261, FPB-RX261 and MCB-RX26T boards support (included SCI, Pinctrl, GPIO, CGC) <br> Added the below drivers support (for EK-RX261, FPB-RX261 only) <br> + I2C <br> + SPI <br> + Flash <br> + ADC <br> + LVD <br> + WDT |
