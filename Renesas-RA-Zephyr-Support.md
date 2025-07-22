@@ -38,17 +38,19 @@ The following content in this page describe current Zephyr support status for Re
 
 ## HWIP support status
 
-RA8x1: EK-RA8M1, EK-RA8D1, MCK-RA8T1.
+Board Macros used in following table:
 
-RA6 (CM4): EK-RA6M1, EK-RA6M2, EK-RA6M3, FPB-RA6E1, FPB-RA6E2, EK-RA6E2.
+- RA8x1: EK-RA8M1, EK-RA8D1, MCK-RA8T1.
 
-RA6 (CM33): EK-RA6M4, EK-RA6M5.
+- RA6 (CM4): EK-RA6M1, EK-RA6M2, EK-RA6M3, FPB-RA6E1, FPB-RA6E2, EK-RA6E2.
 
-RA4 (CM4): EK-RA4M1, EK-RA4W1
+- RA6 (CM33): EK-RA6M4, EK-RA6M5.
 
-RA4 (CM33): EK-RA4E2, FPB-RA4E1, Voice-RA4E1, EK-RA4M2, EK-RA4M3, EK-RA4L1
+- RA4 (CM4): EK-RA4M1, EK-RA4W1
 
-RA2: EK-RA2A1, EK-RA2L1.
+- RA4 (CM33): EK-RA4E2, FPB-RA4E1, Voice-RA4E1, EK-RA4M2, EK-RA4M3, EK-RA4L1
+
+- RA2: EK-RA2A1, EK-RA2L1.
 
 
 |Renesas HW IP| Mapping to Zephyr | Status | Board |
@@ -58,16 +60,16 @@ RA2: EK-RA2A1, EK-RA2L1.
 | SCI (Simple I2C)| [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| Planning | - |
 | SCI (Simple SPI)| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| Planning | - |
 | SCI_B (UART)| [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html) | *Available* | RA8x1 |
-| SCI_B (Simple I2C)| [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| *Available* | RA8x1 |
+| SCI_B (Simple I2C)| [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| *Available* | RA8x1, EK-RA8P1 |
 | SCI_B (Simple SPI)| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| Planning | RA8x1 |
 | RSPI| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| *Available* | RA6 (CM33), RA6 (CM4), RA4 (CM4), RA4 (CM33), RA2 |
-| RSPI_B | [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| *Available* | RA8x1 |
-| RIIC | [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM23), EK-RA2A1 |
+| RSPI_B | [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| *Available* | RA8x1, EK-RA8P1 |
+| RIIC | [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM23), EK-RA2A1, EK-RA8P1 |
 | CANFD| [CAN](https://docs.zephyrproject.org/latest/hardware/peripherals/can/index.html)| *Available* | RA8x1, EK-RA4E2, FPB-RA6E2, EK-RA6E2 |
 | Flash HP | [Flash](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| *Available* | RA8x1, RA6 (CM33), EK-RA4E2, FPB-RA4E1, Voice-RA4E1, EK-RA4M2, EK-RA4M3 |
-| Flash LP | [Flash](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| Planning | - |
-| ULPT| [System Timer](https://docs.zephyrproject.org/latest/doxygen/html/group__clock__apis.html)| *Available* | RA8x1 |
-| LPM | [System Power Management](https://docs.zephyrproject.org/latest/services/pm/index.html)| *Available* | RA8x1 |
+| Flash LP | [Flash](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| PR in progress [#89471](https://github.com/zephyrproject-rtos/zephyr/pull/89471) | EK-RA4M1, EK-RA4W1, EK-RA2A1, EK-RA2L1 |
+| ULPT| [System Timer](https://docs.zephyrproject.org/latest/doxygen/html/group__clock__apis.html)| *Available* | RA8x1, EK-RA8P1 |
+| LPM | [System Power Management](https://docs.zephyrproject.org/latest/services/pm/index.html)| *Available* | RA8x1, EK-RA8P1 |
 | CGC| [Clock control](https://docs.zephyrproject.org/latest/hardware/peripherals/clock_control.html)| *Available* | All available devices |
 | DTC| -| *Available* | All available devices |
 | RSIP-E51A| [TRNG (Entropy)](https://docs.zephyrproject.org/latest/services/crypto/random/index.html)| *Available* | RA8x1 |
@@ -75,24 +77,30 @@ RA2: EK-RA2A1, EK-RA2L1.
 | SCE7 | [TRNG (Entropy)](https://docs.zephyrproject.org/latest/services/crypto/random/index.html)| *Available* | EK-RA6M3, EK-RA6M2, EK-RA6M1|
 | SCE9 | [TRNG (Entropy)](https://docs.zephyrproject.org/latest/services/crypto/random/index.html)| *Available* | EK-RA6M5, EK-RA6M4, FPB-RA6E1, EK-RA4M3, EK-RA4M2, FPB-RA4E1, Voice-RA4E1 |
 | TRNG| [TRNG (Entropy)](https://docs.zephyrproject.org/latest/services/crypto/random/index.html)| *Available* | FPB-RA6E2, EK-RA6E2, EK-RA4E2 |
-| OSPI | [Flash (OSPI)](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| PR in progress [#80799](https://github.com/zephyrproject-rtos/zephyr/pull/80799) | RA8x1 |
-| QSPI | [Flash (QSPI)](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| PR in progress [#78959](https://github.com/zephyrproject-rtos/zephyr/pull/78959) | RA8x1 |
-| SDHI | [SDHC](https://docs.zephyrproject.org/latest/hardware/peripherals/sdhc.html)| *Available* | RA8x1 |
+| OSPI | [Flash (OSPI)](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| *Available* | EK-RA8M1, EK-RA8D1 |
+| QSPI | [Flash (QSPI)](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html)| PR in progress [#78959](https://github.com/zephyrproject-rtos/zephyr/pull/78959) | EK-RA6M3, EK-RA6M4, EK-RA6M5, EK-RA6E2 |
+| SDHI | [SDHC](https://docs.zephyrproject.org/latest/hardware/peripherals/sdhc.html)| *Available* | RA8x1, EK-RA8P1 |
 | ADC12 | [ADC](https://docs.zephyrproject.org/latest/hardware/peripherals/adc.html)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM33) |
-| GPT | [PWM](https://docs.zephyrproject.org/latest/hardware/peripherals/pwm.html)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM33), EK-RA2A1 |
-| AGT | [Counter](https://docs.zephyrproject.org/latest/hardware/peripherals/counter.html)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM33), EK-RA2A1 |
+| GPT | [PWM](https://docs.zephyrproject.org/latest/hardware/peripherals/pwm.html)| *Available* | All available devices |
+| AGT | [Counter](https://docs.zephyrproject.org/latest/hardware/peripherals/counter.html)| *Available* | All available devices |
 | USB HS (device) | [USB device next](https://docs.zephyrproject.org/latest/connectivity/usb/device_next/usb_device.html) | *Available* | RA8x1, RA6 (CM33), EK-RA6M3 |
 | USB HS (host) | [USB host next](https://docs.zephyrproject.org/latest/connectivity/usb/host/api/index.html)| PR in progress [#82730](https://github.com/zephyrproject-rtos/zephyr/pull/82730) | RA8x1 |
 | USB FS (device) | [USB device next](https://docs.zephyrproject.org/latest/connectivity/usb/host/api/index.html)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM33) |
 | USB FS (host) | [USB host next](https://docs.zephyrproject.org/latest/connectivity/usb/host/api/index.html)| Planning | RA8x1 |
 | MIPI-DSI| [MIPI-DSI](https://docs.zephyrproject.org/latest/hardware/peripherals/mipi_dsi.html)| *Available* | EK-RA8D1 |
-| GLCDC | [Display](https://docs.zephyrproject.org/latest/samples/subsys/display/display.html)| *Available* | EK-RA8D1 |
-| ETHERC <br> EDMAC | [Ethernet](https://docs.zephyrproject.org/latest/connectivity/networking/api/ethernet.html)| *Available* | RA8x1 |
+| GLCDC | [Display](https://docs.zephyrproject.org/latest/samples/subsys/display/display.html)| *Available* | EK-RA8D1, EK-RA8P1 |
+| ETHERC <br> EDMAC | [Ethernet](https://docs.zephyrproject.org/latest/connectivity/networking/api/ethernet.html)| *Available* | RA8x1, EK-RA6M3 |
 | DAC12 | [DAC](https://docs.zephyrproject.org/latest/hardware/peripherals/dac.html)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM33), EK-RA2A1 |
-| WDT| [Watchdog](https://docs.zephyrproject.org/latest/hardware/peripherals/watchdog.html)| *Available* |  All available devices  |
-| ACMPHS| [ACMPHS](https://docs.zephyrproject.org/latest/build/dts/api/bindings/comparator/renesas,ra-acmphs.html) | *Available* | RA8x1 |
-| CRC| [CRC](https://docs.zephyrproject.org/latest/doxygen/html/group__crc.html)| PR in progress [#87557](https://github.com/zephyrproject-rtos/zephyr/pull/87557)| RA8x1 |
-| ELC| [ELC]() | PR in progress [#88141](https://github.com/zephyrproject-rtos/zephyr/pull/88141) | RA8x1 |
+| WDT| [Watchdog](https://docs.zephyrproject.org/latest/hardware/peripherals/watchdog.html)| *Available* |  All available devices (except EK-RA8P1)  |
+| ACMPHS| [ACMPHS](https://docs.zephyrproject.org/latest/build/dts/api/bindings/comparator/renesas,ra-acmphs.html) | *Available* | RA8x1, EK-RA8P1 |
+| CRC| [CRC](https://docs.zephyrproject.org/latest/doxygen/html/group__crc.html)| PR in progress [#87557](https://github.com/zephyrproject-rtos/zephyr/pull/87557)| All available devices (except EK-RA8P1) |
+| ELC| [ELC](https://docs.zephyrproject.org/latest/doxygen/html/group__renesas__elc__interface.html) | *Available* | All available devices (except EK-RA8P1) |
+| SSIE| [I2S](https://docs.zephyrproject.org/latest/hardware/peripherals/audio/i2s.html) | *Available* | EK-RA8M1, EK-RA8D1, EK-RA4L1 |
+| I3C| [I3C](https://docs.zephyrproject.org/latest/hardware/peripherals/i3c.html) | *Available* | RA8x1, EK-RA4E2, EK-RA4L1 |
+| DMAC| [DMA](https://docs.zephyrproject.org/latest/hardware/peripherals/dma.html) | PR in progress [#91115](https://github.com/zephyrproject-rtos/zephyr/pull/91115) | All available devices (except EK-RA8P1) |
+| CEU| [Video](https://docs.zephyrproject.org/latest/hardware/peripherals/video.html) | PR in progress [#92146](https://github.com/zephyrproject-rtos/zephyr/pull/92146) | EK-RA8D1 |
+| CTSU| [Input]() | PR in progress [#92433](https://github.com/zephyrproject-rtos/zephyr/pull/92433) | EK-RA2A1, RSSK-RA2L1 |
+
 
 
 ## Build and Flash guideline
