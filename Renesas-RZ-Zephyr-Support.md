@@ -24,13 +24,13 @@ The following content in this page describes current Zephyr support status for R
 
 ## HWIP support status:
 
-* RZ/A2x (CA9): RZ/A2M.
-* RZ/A3x (CA55): RZ/A3UL, RZ/A3M.
-* RZ/G2x (Sub-core CM33): RZ/G2L, RZ/G2LC.
-* RZ/G3x (Sub-core CM33): RZ/G3S.
+* RZ/A2x (CA9): RZ/A2M
+* RZ/A3x (CA55): RZ/A3UL, RZ/A3M
+* RZ/G2x (Sub-core CM33): RZ/G2L, RZ/G2LC
+* RZ/G3x (Sub-core CM33): RZ/G3S
 * RZ/V2x (Sub-core CM33, CR8): RZ/V2L, RZ/V2H
-* RZ/T2x (CR52): RZ/T2L, RZ/T2M.
-* RZ/N2x (CR52): RZ/N2L.
+* RZ/T2x (CR52): RZ/T2L, RZ/T2M
+* RZ/N2x (CR52): RZ/N2L
 
 |Renesas HW IP| Mapping to Zephyr | Status | Board |
 | ----------- | --------- | ------------| ------ | 
