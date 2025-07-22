@@ -39,8 +39,8 @@ Followings are hardware connection for RSKRX130, for more detail, please visit [
 
       | Board           | Channel | Pin function | Pin |
       | --------------- | ------- | ------------ | --- |
-      | RSK_RX130_512KB | SCI1    | TXD1         | P26 |
-      |                 |         | RXD1         | P30 |
+      | RSK_RX130_512KB | SCI5    | TXD5         | PA4 |
+      |                 |         | RXD5         | PA2 |
 
 * **Hardware connection for SPI samples**
 
