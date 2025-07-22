@@ -58,10 +58,10 @@ Board Macros used in following table:
 | I/O Ports| [GPIO](https://docs.zephyrproject.org/latest/hardware/peripherals/gpio.html)| *Available*| All available devices |
 | SCI (UART)| [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html)| *Available*| RA6 (CM33), RA4 (CM4), RA4 (CM33), RA2 |
 | SCI (Simple I2C)| [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| Planning | - |
-| SCI (Simple SPI)| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| Planning | - |
-| SCI_B (UART)| [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html) | *Available* | RA8x1 |
+| SCI (Simple SPI)| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| Planning for v4.3 | RA6 (CM4), RA6 (CM33), RA4 (CM4), RA4 (CM33), RA2 |
+| SCI_B (UART)| [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html) | *Available* | RA8x1, EK-RA8P1 |
 | SCI_B (Simple I2C)| [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| *Available* | RA8x1, EK-RA8P1 |
-| SCI_B (Simple SPI)| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| Planning | RA8x1 |
+| SCI_B (Simple SPI)| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| Planning for v4.3 | RA8x1, EK-RA8P1 |
 | RSPI| [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| *Available* | RA6 (CM33), RA6 (CM4), RA4 (CM4), RA4 (CM33), RA2 |
 | RSPI_B | [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html)| *Available* | RA8x1, EK-RA8P1 |
 | RIIC | [I2C (Master)](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html#i2c-api)| *Available* | RA8x1, RA6 (CM33), RA4 (CM4), RA4 (CM23), EK-RA2A1, EK-RA8P1 |
