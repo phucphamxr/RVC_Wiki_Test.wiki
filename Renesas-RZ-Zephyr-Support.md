@@ -42,9 +42,9 @@ The following content in this page describes current Zephyr support status for R
 | SCI_B (Simple I2C) | [I2C (Master)][I2C] | Planning | RZ/V2N, RZ/V2H |
 | SCI_B (Simple SPI) | [SPI][SPI] | Planning | RZ/V2N, RZ/V2H |
 | SCIF | [UART][UART]| *Available*| RZ/A3x, RZ/G3S, RZ/G2x, RZ/V2x |
-| RSPI | [SPI][SPI] | PR in progress <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3UL, RZ/G2x, RZ/V2x, RZ/N2x, RZ/T2x | 
+| RSPI | [SPI][SPI] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3UL, RZ/G2x, RZ/V2x, RZ/N2x, RZ/T2x | 
 | RIIC | [I2C (Master)][I2C] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x, RZ/N2x, RZ/T2x|
-| CANFD | [CAN][CAN] | PR in progress <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x, RZ/N2x, RZ/T2x |
+| CANFD | [CAN][CAN] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x, RZ/N2x, RZ/T2x |
 | QSPI | [Flash][Flash] | Planning | RZ/A2x, RZ/A3x, RZ/G2x, RZ/G3S, RZ/V2x, RZ/N2x, RZ/T2x |
 | GTM | [Counter][Counter] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x |
 | GTM | [System Timer][System Timer] | PR in progress <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x |
