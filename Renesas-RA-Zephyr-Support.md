@@ -105,7 +105,7 @@ Board Macros used in following table:
 
 ## Build and Flash guideline
 
-For required tool and environment setup to develop Zephyr, please check: [Getting started guide](https://github.com/duynguyenxa/Test/wiki/Getting-started-guide)
+For required tool and environment setup to develop Zephyr, please check: [Getting started guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
 
 **Build command:**
   `$ west build -b ek-ra8m1 -p always samples/basic/blinky`
