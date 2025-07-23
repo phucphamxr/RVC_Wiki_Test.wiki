@@ -47,7 +47,7 @@ The following content in this page describes current Zephyr support status for R
 | CANFD | [CAN][CAN] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x, RZ/N2x, RZ/T2x |
 | QSPI | [Flash][Flash] | Planning | RZ/A2x, RZ/A3x, RZ/G2x, RZ/G3S, RZ/V2x, RZ/N2x, RZ/T2x |
 | GTM | [Counter][Counter] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x |
-| GTM | [System Timer][System Timer] | PR in progress <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x |
+| GTM | [System Timer][System Timer] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3x, RZ/G2x, RZ/V2x |
 | CMTW | [Counter][Counter] | Planning | RZ/N2x, RZ/T2x |
 | CPG | [Clock Control][Clock Control] | *Available* <br> Planning | RZ/G3S <br> RZ/A2x, RZ/A3UL, RZ/G2x, RZ/V2x |
 | CGC | [Clock Control][Clock Control] | Planning | RZ/T2x, RZ/N2x |
