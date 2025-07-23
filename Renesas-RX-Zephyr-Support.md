@@ -37,7 +37,7 @@ Renesas HW IP| Mapping to Zephyr | Status | Board |
 
 ## Build and Flash guideline
 
-For required tool and environment setup to develop Zephyr, please check: https://github.com/duynguyenxa/Test/wiki/Getting-started-guide
+For required tool and environment setup to develop Zephyr, please check: [Getting started guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
 
 Currently RX arch hasn't support on Zephyr SDK yet, so we need to setup GCC RX toolchain as "cross-compile" on Zephyr build system
 For reference, please visit https://docs.zephyrproject.org/latest/develop/toolchains/other_x_compilers.html
