@@ -13,6 +13,7 @@
 <details>
 <summary>RA Sample and Demo Hardware configuration</summary>
 
+* [EK-RA8P1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8P1-Sample-and-Demo-Hardware-configuration) <br>
 * [EK-RA8M1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8M1-Sample-and-Demo-Hardware-configuration) <br>
 * [EK-RA8D1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8D1-Sample-and-Demo-Hardware-configuration) <br>
 * [MCK-RA8T1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/MCK%E2%80%90RA8T1-Sample-and-Demo-hardware-configuration) <br>
