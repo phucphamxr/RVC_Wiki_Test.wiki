@@ -15,8 +15,7 @@ Pin configuration:
 |          |         | GND    | GND              | USB UART GND pin |
 |          |         | P3.3V  | VCC              | USB UART VCC pin |
 
-![image](https://github.com/user-attachments/assets/85da0db0-12f9-439c-833e-4bd877d4711d)
-
+![image](https://github.com/user-attachments/assets/6b5cf529-84b7-48e9-b84d-85a70c66c054)
 
 ## **Hardware connection for UART samples**
 
