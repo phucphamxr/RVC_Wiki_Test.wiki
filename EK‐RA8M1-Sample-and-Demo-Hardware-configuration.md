@@ -183,10 +183,12 @@ Jumper configuration:
 
 ## **Hardware connection for DHCPv4 client samples**
 
-**Remove** jumper J61 to enable Ethernet B
-| Jumper | Configurations |
-| ------ | ------ |
-| J61 | Open |
+* **DHCPv4 client** (`samples/net/dhcpv4_client`)
+
+  **Remove** jumper J61 to enable Ethernet B
+  | Jumper | Configurations |
+  | ------ | ------ |
+  | J61 | Open |
 
 ![Screenshot 2024-07-09 194254](https://github.com/renesas/zephyr/assets/152472968/e87b36e0-7ac6-4561-b958-481a1b85c92c)
 
