@@ -10,8 +10,8 @@ Pin configuration:
 
 | Board    | Channel | Board Pin function | Board Pin | Connect to PMOD 2  |
 | -------- | ------  | ------ | ------ | ------- |
-| EK-RA6M5 | SCI0    | TXD0   | P411 (PMOD 2)    | USB UART RXD pin |
-|          |         | RXD0   | P410 (PMOD 2)    | USB UART TXD pin |
+| EK-RA6M5 | SCI0    | TXD0   | P411 (PMOD 2-2)    | USB UART RXD pin |
+|          |         | RXD0   | P410 (PMOD 2-3)    | USB UART TXD pin |
 |          |         | GND    | GND              | USB UART GND pin |
 |          |         | P3.3V  | VCC              | USB UART VCC pin |
 
