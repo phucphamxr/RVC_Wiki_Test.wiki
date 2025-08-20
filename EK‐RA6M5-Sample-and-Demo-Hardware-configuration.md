@@ -234,3 +234,20 @@ Pin configuration:
    * Hardware configuration: No additional connection.
    * Build command:
          west build -p always -b ek_ra6m5 samples/drivers/dac
+
+## **Hardware connection for DHCPv4 client samples**
+
+* **Note**: In RA6M5, Ethernet buffers do have to be allocated in a non-secure region. It requires reconfiguring Trustzone memory boundary during flash process for ethernet normal working. Renesas Flash partition (RFP) tool will be used for this reconfigure. Please refer to [Renesas Flash Programmer Download](https://www.renesas.com/en/software-tool/renesas-flash-programmer-programming-gui) to download and install RFP tool before flash image.
+
+* Ethernet with RFP tool support is in PR: https://github.com/zephyrproject-rtos/zephyr/pull/88568
+
+
+* **DHCPv4 client** (`samples/net/dhcpv4_client`)
+   * Hardware configuration: Connect ethernet port (J5) to DHCPv4 server (ex. Linux host machine) 
+   * Build command:
+
+         west build -b ek_ra6m5 samples/net/dhcpv4_client -p
+
+   * Flash command with RFP:
+
+         west flash -r rfp
