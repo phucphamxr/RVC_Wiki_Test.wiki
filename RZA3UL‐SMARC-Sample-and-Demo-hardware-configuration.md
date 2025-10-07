@@ -23,10 +23,6 @@ The UART port is accessed by USB Type-microB Connector (CN14).
 
 ## **Hardware connection for GPIO samples**
 
-* [Blinky](https://docs.zephyrproject.org/latest/samples/basic/blinky/README.html) (samples/basic/blinky): Simple LED blinky
-    * HW configuration: No additional connection.
-    * Build command: `$ west build -p always -b rza3ul_smarc samples/basic/blinky`
-
 * [Button](https://docs.zephyrproject.org/latest/samples/basic/button/README.html) (samples/basic/button): Simple button test
     * HW configuration: No additional connection.
     * Build command: `$ west build -p always -b rza3ul_smarc samples/basic/button`
