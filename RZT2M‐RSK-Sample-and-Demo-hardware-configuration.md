@@ -46,3 +46,56 @@ The UART port is accessed by USB-Serial port (CN16).
        * SW6-1 = OFF
 
    * Build command: `west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 tests/drivers/gpio/gpio_basic_api`
+
+## **Hardware connection for ADC samples**
+
+* [ADC with devicetree](https://docs.zephyrproject.org/latest/samples/drivers/adc/adc_dt/README.html) (samples/drivers/adc/adc_dt)
+    * HW configuration: No additional connection.
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 samples/drivers/adc/adc_dt`
+
+* [ADC sequence sample](https://docs.zephyrproject.org/latest/samples/drivers/adc/adc_sequence/README.html) (samples/drivers/adc/adc_sequence)
+    * HW configuration: No additional connection.
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 samples/drivers/adc/adc_sequence`
+
+* **zTest adc_api** (tests/drivers/adc/adc_api)
+    * HW configuration: No additional connection.
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 tests/drivers/adc/adc_api`
+
+## **Hardware connection for Counter samples**
+
+* [Counter Alarm](https://docs.zephyrproject.org/latest/samples/drivers/counter/alarm/README.html) (samples/drivers/counter/alarm)
+    * HW configuration: No additional connection.
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 samples/drivers/counter/alarm`
+
+* **zTest counter_basic_api** (tests/drivers/counter/counter_basic_api)
+    * HW configuration: No additional connection.
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 tests/drivers/counter/counter_basic_api`
+
+## **Hardware connection for I2C samples**
+
+* **zTest i2c_api** (tests/drivers/i2c/i2c_api)
+    * HW configuration: Connect the GY271 sensor module to Mikro Bus as per the following pin configuration
+        | GY271 | Mikro Bus |
+        | ------| -------- |
+        | VCC | Pin 6 |
+        | GND |	GND |
+        | SCL | SCL |
+        | SDA |	SDA |
+        | DDBY | - |
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 tests/drivers/i2c/i2c_api`
+
+## **Hardware connection for PWM samples**
+
+* **zTest pwm_api** (tests/drivers/pwm/pwm_api)
+    * HW configuration: PWM output via CN1 pin 8
+    * Build command: `$ west build -p always -b rzn2l_rsk tests/drivers/pwm/pwm_api`
+
+* **zTest pwm_loopback** (tests/drivers/pwm/pwm_loopback)
+    * HW configuration: wire CN1 pin 8 (GPT ch0 - GTIOCA) and JA6 pin 13 (GPT ch4 - GTIOCA) 
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 tests/drivers/pwm/pwm_loopback`
+
+## **Hardware connection for SPI samples**
+
+* [SPI bitbang](https://docs.zephyrproject.org/latest/samples/drivers/spi_bitbang/README.html) (samples/drivers/spi_bitbang)
+    * HW configuration: wire MikroBus pin 5 (MISO) to MikroBus pin 6 (MOSI)
+    * Build command: `$ west build -p always -b rzt2m_rsk/r9a07g075m24gbg/cr520 samples/drivers/spi_bitbang`
