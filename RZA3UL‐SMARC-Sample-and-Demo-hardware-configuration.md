@@ -65,7 +65,7 @@ The UART port is accessed by USB Type-microB Connector (CN14).
 
 * **zTest i2c_api** (tests/drivers/i2c/i2c_api)
     * HW configuration: Connect the GY271 sensor module to PMOD 1 (SMARC Carrier Board) as per the following pin configuration
-        | GY271 | PMOD1_6A |
+        | GY271 | PMOD 1 |
         | ------| -------- |
         | VCC | Pin 6 |
         | GND |	Pin 5 |
