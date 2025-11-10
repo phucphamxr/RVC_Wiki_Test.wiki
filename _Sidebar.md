@@ -33,6 +33,7 @@
 * [EK-RA4M2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M2-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA4M3 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M3-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA4W1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4W1-Sample-and-Demo-hardware-configuration) <br>
+* [MCK-RA4T1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/MCK-RA4T1-Sample-and-Demo-hardware-configuration)      <br>
 * [EK-RA2A1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA2A1-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA2L1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA2L1-Sample-and-Demo-hardware-configuration) <br>
 * [AWS MQTT demo application](https://github.com/renesas/zephyr/wiki/Run-AWS-IOT-core-MQTT-sample-on-EK%E2%80%90RA8M1) <br>
