@@ -4,6 +4,7 @@ Followings are hardware connection and test samples for MCK-RA4T1, for more deta
 
 Use Debug On-Board mode: MCK-RA4T1 board require to configure the jumpers for serial communication with host.
 
+<img width="331" height="333" alt="mck-ra4t1" src="https://github.com/user-attachments/assets/eb80a13f-de49-49e4-9a40-00c92ded186c" />
 
 ## **Hardware connection for UART samples**
 
