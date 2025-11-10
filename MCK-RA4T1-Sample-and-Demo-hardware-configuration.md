@@ -26,8 +26,8 @@ Use Debug On-Board mode: MCK-RA4T1 board require to configure the jumpers for se
 * Hardware configuration: Loopback for TXD and RXD
 	 | Board    | Channel | Pin function | Pin | Connect to |
 	 | -------- | ------  | ------ | ------ | ----- |
-	 | MCK-RA4T1 | SCI0    | TXD0 | P410 | Loopback to RXD0 pin |
-	 |          |         | RXD0 | P411 | Loopback to RXD0 pin |
+	 | MCK-RA4T1 | SCI0    | TXD0 | P411 | Loopback to RXD0 pin |
+	 |          |         | RXD0 | P410 | Loopback to TXD0 pin |
    * Build command:
 
          west build -p always -b mck_ra4t1 tests/drivers/uart/uart_async_api/
@@ -39,8 +39,8 @@ Use Debug On-Board mode: MCK-RA4T1 board require to configure the jumpers for se
    * Hardware configuration:  Loopback for MISO and MOSI
 	 | Board    | Channel | Pin function | Pin    | Connect to        |
 	 | -------- | ------  | ------------ | ------ | ----------------- |
-	 | MCK-RA4T1 | SPI0   | MISOA_B        | P206   | Loopback to MOSIA_B |
-	 |          |         | MOSIA_B       | P207   | Loopback to MISOA_B |
+	 | MCK-RA4T1 | SPI0   | MISOA_A        | P206   | Loopback to MOSIA_A |
+	 |          |         | MOSIA_A       | P207   | Loopback to MISOA_A |
    * Build command:
 
          west build -p always -b mck_ra4t1 tests/drivers/spi/spi_loopback
