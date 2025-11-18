@@ -9,6 +9,9 @@ Followings are hardware connection and test samples for RZ/V2L-SMARC, for more d
 
 The UART port is accessed by connecting [Pmod USBUART](https://store.digilentinc.com/pmod-usbuart-usb-to-uart-interface/) to the upper side of PMOD 1.
 
+## **Hardware connection for OpenAMP samples**
+Please follow [OpenAMP Linux Zephyr RPMsg](https://docs.zephyrproject.org/latest/samples/boards/renesas/openamp_linux_zephyr/README.html)
+
 ## **Hardware connection for UART samples**
 
 * [echo_bot](https://docs.zephyrproject.org/latest/samples/drivers/uart/echo_bot/README.html) (samples/drivers/uart/echo_bot):
