@@ -70,9 +70,6 @@ The following content in this page describes current Zephyr support status for R
 | ------ | ------ |
 | [wip_rz](https://github.com/renesas/zephyr/tree/wip_rz) | Work in progress for RZ platforms. Contain latest supports for RZ platforms. It included modules under review in Pull Request (PR).|
 
-For ongoing PR on Zephyr upstream activity regarding Renesas RA MCU series on Zephyr, please visit: https://github.com/zephyrproject-rtos/zephyr/labels/platform%3A%20Renesas%20RA
-
-
 For ongoing PR on Zephyr upstream activity regarding Renesas RZ MPU series on Zephyr, please visit: https://github.com/zephyrproject-rtos/zephyr/labels/platforms%3A%20Renesas%20RZ
 
 [RZ/V2H-EVK Renesas]: <https://www.renesas.com/en/design-resources/boards-kits/rz-v2h-evk>
