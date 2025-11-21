@@ -9,7 +9,7 @@ Followings are hardware connection and test samples for RZ/A3M-EK, for more deta
 
 ## **Board set-up**
 EK-RZ/A3M uses Initial Program Loader (IPL) to perform initial settings and copy the Zephyr image from flash to DDR SRAM for execution.
-It only needs to be written to flash at least once before running Zephyr. Follow "3. Set Up a Target Board" and "4. Tutorial: Your First RZ MPU Project - Blinky" of [RZ/A Getting Started with Flexible Software Package](https://www.renesas.com/en/document/apn/rza-getting-started-flexible-software-package) to set up the board and write the first blinky project, the IPL **rza3ul_smarc_qspi_ipl.srec** will be downloaded at debug step.
+It only needs to be written to flash at least once before running Zephyr. Follow "3. Set Up a Target Board" and "4. Tutorial: Your First RZ MPU Project - Blinky" of [RZ/A Getting Started with Flexible Software Package](https://www.renesas.com/en/document/apn/rza-getting-started-flexible-software-package) to set up the board and write the first blinky project, the IPL **rza3m_ek_nor_ipl.srec** will be downloaded at debug step.
 
 ## **Hardware connection for LVGL samples**
 
