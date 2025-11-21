@@ -46,5 +46,5 @@ It only needs to be written to flash at least once before running Zephyr. Follow
 
 * **zTest gpio_basic_api** (tests/drivers/gpio/gpio_basic_api):
 
-   * Hardware configuration: wire pin P01_3 (Pmod0-9) to pin P01_4 (Pmod0-10)
+   * Hardware configuration: wire pin P5_3 to pin P8_0
    * Build command: `west build -p always -b rza3m_ek tests/drivers/gpio/gpio_basic_api`
