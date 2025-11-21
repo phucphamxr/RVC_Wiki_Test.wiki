@@ -15,7 +15,7 @@ It only needs to be written to flash at least once before running Zephyr. Follow
 
 * [LVGL basic sample](https://docs.zephyrproject.org/latest/samples/modules/lvgl/demos/README.html) (samples/modules/lvgl/demos)
     * HW configuration: Connect the MIPI Graphics Expansion Board 2 with the board RZ/A3M-EK
-    * Build command: `$ west build -p always -b rza3m_ek --shield rtkapplcdms02001be samples/modules/lvgl/demos/ -DCONFIG_LV_Z_DEMO_BENCHMARK=y`
+    * Build command: `$ west build -p always -b rza3m_ek --shield rtkapplcdms02001be samples/modules/lvgl/demos -DCONFIG_LV_Z_DEMO_BENCHMARK=y`
 
 ## **Hardware connection for UART samples**
 
