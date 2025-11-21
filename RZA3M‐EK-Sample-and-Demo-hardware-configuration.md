@@ -31,6 +31,10 @@ It only needs to be written to flash at least once before running Zephyr. Follow
 
 ## **Hardware connection for GPIO samples**
 
+* [Blinky](https://docs.zephyrproject.org/latest/samples/basic/blinky/README.html) (samples/basic/blinky): Simple LED blinky
+    * HW configuration: No additional connection.
+    * Build command: `$ west build -p always -b rza3m_ek samples/basic/blinky`
+
 * [Button](https://docs.zephyrproject.org/latest/samples/basic/button/README.html) (samples/basic/button): Simple button test
     * HW configuration: No additional connection.
     * Build command: `$ west build -p always -b rza3m_ek samples/basic/button`
