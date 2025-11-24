@@ -11,8 +11,9 @@ The following content in this page describe current Zephyr support status for Re
 
 | Device name | Status | Samples and demo Hardware connection|
 | ----------- | ------ | ---------------- |
-| [EK-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ek-rx261-evaluation-kit-rx261-mcu-group) | **In-progress contribution** to Zephyr main repo [#90708](https://github.com/zephyrproject-rtos/zephyr/pull/90708) <br> **WIP branch available**, detail information are described in the next part <br> | [EK-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RX261-Sample-Configuration) |
-| [FPB-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/fpb-rx261-fast-prototyping-board-rx261-mcu-group) | **In-progress contribution** to Zephyr main repo [#90708](https://github.com/zephyrproject-rtos/zephyr/pull/90708) <br> **WIP branch available**, detail information are described in the next part <br> | [FPB-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RX261-Sample-Configuration) |
+| [EK-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ek-rx261-evaluation-kit-rx261-mcu-group) | Available on Zephyr main repository <br> [EK-RX261 Zephyr documentation](https://docs.zephyrproject.org/latest/boards/renesas/ek_rx261/doc/index.html) | [EK-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RX261-Sample-Configuration) |
+| [FPB-RX261](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/fpb-rx261-fast-prototyping-board-rx261-mcu-group) | Available on Zephyr main repository <br> [FPB-RX261 Zephyr documentation](https://docs.zephyrproject.org/latest/boards/renesas/fpb_rx261/doc/index.html) | [FPB-RX261 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RX261-Sample-Configuration) |
+| [MCB-RX26T](https://www.renesas.com/en/design-resources/boards-kits/mcb-rx26t-type-b) | Available on Zephyr main repository <br> [MCB-RX26T Zephyr documentation](https://docs.zephyrproject.org/latest/boards/renesas/mcb_rx26t/doc/index.html) | [MCB-RX26T Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RSKRX130-Sample-configuration) |
 | [RSK-RX130](https://www.renesas.com/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx130-512kb-starter-kit-renesas-starter-kit-rx130-512kb)   | Available on Zephyr main repository <br> [RSK-RX130 Zephyr documentation](https://docs.zephyrproject.org/latest/boards/renesas/rsk_rx130/doc/index.html) | [RSK-RX130-512KB Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/RSKRX130-Sample-configuration) |
 | QEMU RX     | Available on Zephyr main repository <br> [QEMU Zephyr documentation](https://docs.zephyrproject.org/latest/boards/qemu/rx/doc/index.html) | |
 
@@ -21,19 +22,21 @@ The following content in this page describe current Zephyr support status for Re
 
 Renesas HW IP| Mapping to Zephyr | Status | Board |
 | ----------- | --------- | ------------| ------ |
-| I/O Ports | [GPIO](https://docs.zephyrproject.org/latest/hardware/peripherals/gpio.html)| *Available*| RSK-RX130 |
-| SCI (UART) | [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html)| *Available*| QEMU RX |
+| I/O Ports | [GPIO](https://docs.zephyrproject.org/latest/hardware/peripherals/gpio.html)| *Available*| RSK-RX130, EK-RX261, FPB-RX261, MCB-RX26T |
+| SCI (UART) | [UART](https://docs.zephyrproject.org/latest/hardware/peripherals/uart.html)| *Available*| All available devices |
 | CGC | [Clock control](https://docs.zephyrproject.org/latest/hardware/peripherals/clock_control.html)| *Available* | All available devices |
-| CMT | [System Timer](https://docs.zephyrproject.org/latest/doxygen/html/group__timer__apis.html)| *Available* | RSK-RX130, QEMU RX |
+| CMT | [System Timer](https://docs.zephyrproject.org/latest/doxygen/html/group__timer__apis.html)| *Available* | All available devices |
 | MTU | [PWM](https://docs.zephyrproject.org/latest/hardware/peripherals/pwm.html)| *Available* | RSK-RX130 |
 | RI2C | [I2C](https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html) | *Available* | RSK-RX130 |
 | RSPI | [SPI](https://docs.zephyrproject.org/latest/hardware/peripherals/spi.html) | *Available* | RSK-RX130 |
-| ADC | [ADC](https://docs.zephyrproject.org/latest/hardware/peripherals/adc.html) | In-progress review in upstream Zephyr repo [#90203](https://github.com/zephyrproject-rtos/zephyr/pull/90203) <br> Available in WIP branch | RSK-RX130 |
-| Flash controller | [Flash](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html) | In-progress review in upstream repo [#89637](https://github.com/zephyrproject-rtos/zephyr/pull/89637)<br> Available in WIP branch  | RSK-RX130 |
-| WDT | [Watchdog](https://docs.zephyrproject.org/latest/hardware/peripherals/watchdog.html) | In-progress review in upstream repo [#89914](https://github.com/zephyrproject-rtos/zephyr/pull/89914) <br> Available in WIP branch  | RSK-RX130 |
-| DTC | - | Available in WIP branch | RSK-RX130 |
-| LVD | - | Available in WIP branch | RSK-RX130 |
-| LPC | - | Available in WIP branch | RSK-RX130 |
+| ADC | [ADC](https://docs.zephyrproject.org/latest/hardware/peripherals/adc.html) | *Available* | RSK-RX130 |
+| Flash controller | [Flash](https://docs.zephyrproject.org/latest/hardware/peripherals/flash.html) | *Available*  | RSK-RX130 |
+| WDT | [Watchdog](https://docs.zephyrproject.org/latest/hardware/peripherals/watchdog.html) | *Available*  | RSK-RX130 |
+| DTC | - | *Available* | RSK-RX130, EK-RX261, FPB-RX261 |
+| LVD | [Comparator](https://docs.zephyrproject.org/latest/hardware/peripherals/comparator.html) | *Available* | RSK-RX130 |
+| LPC | [PM](https://docs.zephyrproject.org/latest/services/pm/index.html) | *Available* | RSK-RX130 |
+| CTSU | [Input](https://docs.zephyrproject.org/latest/services/input/index.html) | *Available* | RSK-RX130 |
+| External interrupt| - | *Available* | RSK-RX130 |
 
 ## Build and Flash guideline
 
