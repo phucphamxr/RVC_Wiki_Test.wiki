@@ -27,6 +27,19 @@ The EK-RX261 board features an onboard E2 OB debugger, connected via the J26 (US
 
          west build -b ek_rx261 tests/drivers/uart/uart_basic_api/
 
+* **zTest uart_async_api** (`tests/drivers/uart/uart_async_api`):
+
+   * Hardware configuration:  Loopback for TXD12 and RXD12
+
+      | Board     | Channel | Pin function | Pin |
+      |-----------|---------|--------------|-----|
+      | EK-RX261  | 12      | TX           | PE1 |
+      |           |         | RX           | PE2 |
+
+   * Build command:
+
+         west build -b ek_rx261 tests/drivers/uart/uart_basic_api/
+
 ## **Hardware connection for SPI samples**
 
 * **zTest spi_loopback** (`tests/drivers/spi/spi_loopback`)
