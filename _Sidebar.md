@@ -13,6 +13,9 @@
 <details>
 <summary>RA Sample and Demo Hardware configuration</summary>
 
+* [EK-RA8M2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8M2-Sample-and-Demo-Hardware-configuration) <br>
+* [EK-RA8D2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8D2-Sample-and-Demo-Hardware-configuration) <br>
+* [MCK-RA8T2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/MCK%E2%80%90RA8T2-Sample-and-Demo-Hardware-configuration) <br>
 * [EK-RA8P1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8P1-Sample-and-Demo-Hardware-configuration) <br>
 * [EK-RA8M1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8M1-Sample-and-Demo-Hardware-configuration) <br>
 * [EK-RA8D1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA8D1-Sample-and-Demo-Hardware-configuration) <br>
@@ -28,6 +31,7 @@
 * [FPB-RA4E1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/FPB%E2%80%90RA4E1-Sample-and-Demo-hardware-configuration) <br>
 * [Voice-RA4E1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/Voice%E2%80%90RA4E1-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA4E2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4E2-Sample-and-Demo-hardware-configuration) <br>
+* [EK-RA4C1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK_RA4C1-Sample-and-Demo-Hardware-configuration) <br>
 * [EK-RA4L1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4L1-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA4M1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M1-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA4M2 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA4M2-Sample-and-Demo-hardware-configuration) <br>
