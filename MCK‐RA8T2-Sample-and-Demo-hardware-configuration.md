@@ -21,7 +21,7 @@ For example:
 | J29 | Jumpers on pins 1-2, 3-4, 5-6, 7-8 |
 
 
-<img width="845" alt="MCK_RA8T2_Debug_connection" src="">
+<img width="845" alt="MCK_RA8T2_Debug_connection" src="https://github.com/user-attachments/assets/7b6325c3-2364-4c8e-bc42-20ecca3e2fa8">
 
 ## **Hardware connection for UART samples**
 
