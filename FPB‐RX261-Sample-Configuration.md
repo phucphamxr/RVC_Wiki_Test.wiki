@@ -43,6 +43,18 @@ Pin configuration:
 
          west build -b fpb_rx261 -p always tests/drivers/gpio/gpio_basic_api/
 
+* **zTest uart_async_api** (`tests/drivers/uart/uart_async_api`):
+
+   * Hardware configuration:  Loopback for TXD12 and RXD12
+
+      | Board     | Channel | Pin function | Pin |
+      |-----------|---------|--------------|-----|
+      | FPB-RX261 | 12      | TX           | PE1 |
+      |           |         | RX           | PE2 |
+
+   * Build command:
+
+         west build -b fpb_rx261 tests/drivers/uart/uart_basic_api/
 
 ## **Hardware connection for UART samples and tests**
 
