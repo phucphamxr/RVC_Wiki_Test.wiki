@@ -21,7 +21,8 @@ For example:
 | J29    | Jumpers on pins 1-2, 3-4, 5-6, 7-8 |
 
 
-<img width="845" alt="EK_RA8D2_Debug_connection" src="">
+<img width="845" alt="EK_RA8D2_Debug_connection" src="https://github.com/user-attachments/assets/50d7435d-7033-4a7a-abbb-6f8a4a4a511e">
+
 
 Set the configuration switches (SW4) on the EK-RA8D2 board as below:
 
