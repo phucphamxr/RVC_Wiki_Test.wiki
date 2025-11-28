@@ -6,7 +6,7 @@ Followings are hardware connection and test samples for RZ/T2L-RSK, for more det
 | -- | -------------- | ------ |
 | SW4[1:3] | ON, ON, OFF | xSPI1 boot mode (x1 boot Serial flash)
 | CN17 | Jumper on pins 2-3 | VCC1833_3 is 1.8V
-| C33 | Jumper on pins 1-2 | On-board QSPI Serial Flash (IC3)
+| CN33 | Jumper on pins 1-2 | On-board QSPI Serial Flash (IC3)
 | J9 | Open | J-Link OB
 
 The UART port is accessed by USB-Serial port (CN16).
