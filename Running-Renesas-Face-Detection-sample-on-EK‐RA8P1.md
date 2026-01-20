@@ -58,7 +58,32 @@ Application run on board will The application captures image frames from an Ardu
 ## Appendix
 How to generate Vela-compiled model for Ethos U55 256:
 Downloading the model from [here](https://github.com/emza-vs/ModelZoo/blob/master/object_detection/yolo-fastest_192_face_v4.tflite) or following command:
+```bash
 $  wget https://github.com/emza-vs/ModelZoo/blob/master/object_detection/yolo-fastest_192_face_v4.tflite
+```
+
 1. Open the Bash and create a virtual environment:
+```bash
 $ cd path/to/your/model/folder
 $ python3 -m venv .venv
+```
+
+2. For Windows with Git bash:
+```bash
+$ source .venv/Scripts/activate 
+$ pip install ethos-u-vela
+```
+For Linux:
+```bash
+$ source .venv/bin/activate 
+$ pip install ethos-u-vela
+```
+3. Optimizing the model for Ethos-U using Vela (RA8P1 is using **ETHOS U55 256** variant):
+```bash
+$ vela yolo-fastest_192_face_v4.tflite --output-dir . --accelerator-config ethos-u55-256 --system-config Ethos_U55_High_End_Embedded --memory-mode Shared_Sram
+```
+
+4. Converting to C array:
+$ xxd -c 16 -i yolo-fastest_192_face_v4_vela.tflite yolo-fastest_192_face_v4_vela.tflite.h
+Note: This model (yolo-fastest_192_face_v4_vela.tflite.h) has already been added to the sample.
+
