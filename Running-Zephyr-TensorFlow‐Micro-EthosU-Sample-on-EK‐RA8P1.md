@@ -1,4 +1,4 @@
-# Zephyr TensorFlow-Micro EthosU Sample on EK_RA8P1
+# Zephyr TensorFlow-Micro EthosU Sample on EK-RA8P1
 
 Application: [TensorFlow Lite for Microcontrollers on Arm Ethos-U — Zephyr Project Documentation](https://docs.zephyrproject.org/latest/samples/modules/tflite-micro/tflm_ethosu/README.html#tflite-ethosu)
 
