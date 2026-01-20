@@ -41,6 +41,8 @@
 * [EK-RA2A1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA2A1-Sample-and-Demo-hardware-configuration) <br>
 * [EK-RA2L1 Sample and Demo hardware configuration](https://github.com/renesas/zephyr/wiki/EK%E2%80%90RA2L1-Sample-and-Demo-hardware-configuration) <br>
 * [AWS MQTT demo application](https://github.com/renesas/zephyr/wiki/Run-AWS-IOT-core-MQTT-sample-on-EK%E2%80%90RA8M1) <br>
+* [Zephyr TensorFlow-Micro EthosU Sample on EK‐RA8P1](https://github.com/renesas/zephyr/wiki/Running-Zephyr-TensorFlow%E2%80%90Micro-EthosU-Sample-on-EK%E2%80%90RA8P1) <br>
+* [Zephyr TensorFlow‐Micro EthosU Face Detection Sample on EK‐RA8P1](https://github.com/renesas/zephyr/wiki/Running-Renesas-Face-Detection-sample-on-EK%E2%80%90RA8P1) <br>
 
 </details>
 
