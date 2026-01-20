@@ -230,3 +230,7 @@ Renesas comparator (`samples/boards/renesas/comparator`): Connect SW1 to Analog 
 | ------ | ------ | ------ | ------ |
 | EK-RA8P1 | SW1 | User push-button | P009 |
 |        | ACMPHS0 | IVCMP3 | P001 |
+
+## **Zephyr TensorFlow-Micro EthosU Samples **
+* [Zephyr TensorFlow-Micro EthosU Sample on EK‐RA8P1](https://github.com/renesas/zephyr/wiki/Running-Zephyr-TensorFlow%E2%80%90Micro-EthosU-Sample-on-EK%E2%80%90RA8P1) <br>
+* [TensorFlow‐Micro EthosU Face Detection Sample on EK‐RA8P1](https://github.com/renesas/zephyr/wiki/Running-Renesas-Face-Detection-sample-on-EK%E2%80%90RA8P1) <br>
