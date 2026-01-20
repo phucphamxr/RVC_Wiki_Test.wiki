@@ -1,4 +1,4 @@
-# Zephyr TensorFlow-Micro EthosU face detection on EK-RA8P1
+# TensorFlow-Micro EthosU face detection on EK-RA8P1
 
 Branch information: https://github.com/renesas/zephyr/tree/wip/face_detection_sample
 
