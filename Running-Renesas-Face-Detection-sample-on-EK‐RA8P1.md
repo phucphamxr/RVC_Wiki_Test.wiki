@@ -40,7 +40,7 @@ Branch information: https://github.com/renesas/zephyr/tree/wip/face_detection_sa
 Build and Flash the Application:
 Use west build to compile the Face Detection application:
 ```bash
-$ west build -b ek_ra8p1/r7ka8p1kflcac/cm85 --shield rtkmipilcdb00000be -–shield  arducam_cu450_ov5640_dvp -p always samples/modules/tflite-micro/face_detection_ethos/
+$ west build -b ek_ra8p1/r7ka8p1kflcac/cm85 -p always samples/modules/tflite-micro/face_detection_ethos/ --shield rtkmipilcdb00000be --shield arducam_cu450_ov5640_dvp
 ```
 Flashing the application is simple as building, after do the build command just do in console:
 ```bash
