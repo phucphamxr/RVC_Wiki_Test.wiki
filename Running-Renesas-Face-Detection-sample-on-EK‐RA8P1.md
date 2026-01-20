@@ -21,6 +21,7 @@ Branch information: https://github.com/renesas/zephyr/tree/wip/face_detection_sa
    $ cd <path to your zephyrproject>/zephyr/
    $ git remote add renesas_github https://github.com/renesas/zephyr.git 
    $ git fetch renesas_github wip/face_detection_sample
+   $ git checkout wip/face_detection_sample
    ```
 
    c. Update lvgl, tflite-micro and hal_renesas revision:
