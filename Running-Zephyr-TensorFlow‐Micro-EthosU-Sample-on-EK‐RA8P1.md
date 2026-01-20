@@ -61,10 +61,12 @@ After execute above steps, you will get below output file
 - testing_output/Identity/0_no-header.npy.h => output.h
 
 #### 2. Build, flash and verify sample
+```bash
 $ west config manifest.project-filter -- +tflite-micro
 $ west update
 $ west build -p -b ek_ra8p1/r7ka8p1kflcac/cm85 samples/modules/tflite-micro/tflm_ethosu
 $ west flash
+```
 
 Console log:
 <img width="822" height="388" alt="image" src="https://github.com/user-attachments/assets/16ffead8-e292-4513-b2d2-a38d027fef27" />
