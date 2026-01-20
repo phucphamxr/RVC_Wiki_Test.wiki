@@ -84,6 +84,8 @@ $ vela yolo-fastest_192_face_v4.tflite --output-dir . --accelerator-config ethos
 ```
 
 4. Converting to C array:
+```bash
 $ xxd -c 16 -i yolo-fastest_192_face_v4_vela.tflite yolo-fastest_192_face_v4_vela.tflite.h
+```
 Note: This model (yolo-fastest_192_face_v4_vela.tflite.h) has already been added to the sample.
 
