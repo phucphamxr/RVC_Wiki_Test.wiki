@@ -68,7 +68,3 @@ $ west flash
 
 Console log:
 <img width="822" height="388" alt="image" src="https://github.com/user-attachments/assets/16ffead8-e292-4513-b2d2-a38d027fef27" />
-
-
-
-
