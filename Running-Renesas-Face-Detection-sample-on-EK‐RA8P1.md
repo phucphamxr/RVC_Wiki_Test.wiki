@@ -1,7 +1,9 @@
 # TensorFlow-Micro EthosU face detection on EK-RA8P1
 
 Branch information: https://github.com/renesas/zephyr/tree/wip/face_detection_sample
+
 Application: https://github.com/renesas/zephyr/tree/wip/face_detection_sample/samples/modules/tflite-micro/face_detection_ethos
+
 README: https://github.com/renesas/zephyr/blob/wip/face_detection_sample/samples/modules/tflite-micro/face_detection_ethos/README.rst
 
 **Hardware requirement:**
