@@ -70,7 +70,8 @@
 
 2. Modify "CONFIG_AWS_ENDPOINT" config in "zephyr/samples/net/cloud/aws_iot_mqtt/prj.conf" to your AWS account End point (it can be check in AWS IoT -> Settings)
 
-<img width="845" src="https://github.com/renesas/zephyr/assets/152472968/beaf5853-0c92-4c16-a9f0-73b897fa0242">
+<img width="845" src="https://github.com/user-attachments/assets/52215713-ca70-46bc-825d-a108ead804d3" />
+
 
 <img width="845" src="https://github.com/renesas/zephyr/assets/152472968/dab02c6f-6650-4618-b2d9-2c3654bf1929">
 
