@@ -8,7 +8,8 @@ Followings are hardware connection and test samples for the R-Car X5H Ironhide b
 
 <img width="1000" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/8ecc7f46-5799-4c21-b3a5-3f6f80d6604f">
 
-<img width="845" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/693c4fe1-9ff8-4027-b650-4d8035dab0f8">
+<img width="845" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/451425d7-8cfc-4056-9eee-491a73479788" />
+
 
 
 ## Hardware connection for UART samples
