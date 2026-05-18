@@ -8,9 +8,6 @@ Followings are hardware connection and test samples for the R-Car X5H Ironhide b
 
 <img width="845" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/881915a4-7ce7-42fe-a22d-7a26ca1a33e5" />
 
-<img width="4023" height="2268" alt="Picture3" src="https://github.com/user-attachments/assets/f3a01e32-d990-406c-bca3-9131aaf4d297" />
-
-
 ## Hardware connection for UART samples
 
 * [echo_bot](https://docs.zephyrproject.org/latest/samples/drivers/uart/echo_bot/README.html) (samples/drivers/uart/echo_bot):
