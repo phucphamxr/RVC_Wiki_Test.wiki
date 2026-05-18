@@ -6,10 +6,7 @@ Followings are hardware connection and test samples for the R-Car X5H Ironhide b
 | --------- | ----------------- | ---------------------------------- |-----------|--------------------|
 | CN44_USB_PORT  | CPU Board             | SCIF1/HSCIF0           | FT2232H-56Q  | Default Zephyr serial on SCIF1/ Linux serial on HSCIF0|
 
-<img width="1000" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/8ecc7f46-5799-4c21-b3a5-3f6f80d6604f">
-
-<img width="845" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/451425d7-8cfc-4056-9eee-491a73479788" />
-
+<img width="845" alt="R-Car_X5H_CN44_Debug_connection" src="https://github.com/user-attachments/assets/881915a4-7ce7-42fe-a22d-7a26ca1a33e5" />
 
 
 ## Hardware connection for UART samples
